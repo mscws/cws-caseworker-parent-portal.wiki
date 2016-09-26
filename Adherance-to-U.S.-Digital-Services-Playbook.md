@@ -44,11 +44,11 @@ How does the service’s design visually relate to other government services? | 
 **Checklist** |**What we did**
 :------------- |:-------------
 Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed	 | We focused on the MVP and placed the remaining stories in the icebox (low-priority backlog)
-Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint with users. *(2f)*
-Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated in a large meeting room and via Slack. Our daily scrum meetings were facilitated both in person and via dial-in and were kept to 15 minutes. Many team hack sessions were conducted to collaboratively develop pieces of working software.
-Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised 4 developers (including one UX designer/developer), one Scrum Master, one User Researcher/Usability Tester, and the Product Manager
+Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint with users.
+Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated via Skype Meetings and Microsoft Lync. Our daily scrum meetings were facilitated via Skype Meetings and were kept to 15 minutes.
+Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised 2 developers (back-end and front-end), one Agile Coach / Scrum Master, one Tech Writer, one User Researcher/Usability Tester, and the Product Manager
 Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”	| Our Product Manager developed and prioritized user stories in the product backlog. 
-Use a source code version control system | We utilized GitHub for our source code repository. *(2m)*
+Use a source code version control system | We utilized GitHub for our source code repository.
 Give the entire project team access to the issue tracker and version control system | All team members had access to PivotalTracker and GitHub.
 Use code reviews to ensure quality | Frequent code reviews were conducted among development team members.
 **Key Questions** |**Answers**
