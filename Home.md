@@ -2,13 +2,13 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 # Sections
 
-## [Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/Application-Architecture)
+## [Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Application-Architecture)
 
-## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/Infrastructure-Architecture)
+## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Infrastructure-Architecture)
 
-## [Continuous Integration](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-caseworker-parent-portal.wiki/Continuous-Integration)
+## [Continuous Integration](https://github.com/mscws/cws-caseworker-parent-portal/cws-caseworker-parent-portal.wiki/Continuous-Integration)
 
-## [Deployment Documents](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/Deployment-Documentation)
+## [Deployment Documents](https://github.com/mscws/cws-caseworker-parent-portal/cws-parent-portal.wiki/Deployment-Documentation)
 
 ## [Adherance to U.S. Digital Services Playbook](https://github.com/mscws/cws-caseworker-parent-portal-documentation-documentation/cws-parent-portal.wiki/Adherence-to-U.S.-Digital-Services-Playbook)
 
