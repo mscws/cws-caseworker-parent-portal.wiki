@@ -6,7 +6,7 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/Infrastructure-Architecture)
 
-## [Continuous Integration](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/Continuous-Integration)
+## [Continuous Integration](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-caseworker-parent-portal.wiki/Continuous-Integration)
 
 ## [Deployment Documents](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/Deployment-Documentation)
 
