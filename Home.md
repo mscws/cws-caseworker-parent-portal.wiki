@@ -25,15 +25,20 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 ## [Mobile UI Screenshots](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/Mobile-UI-Screenshots)
 
 ## User Stories
-### [Create Profile](https://github.com/mscws/cws-caseworker-parent-portal-documentation-documentation/cws-parent-portal.wiki/User-Story:-Create-Profile)
+### [Child Care Provider Basic Search](https://github.com/mscws/cws-careworker-parent-portal-documentation/wiki/User-Story:-Child-Care-Provider-Basic-Search)
+	
+### [Child Care Provider Advanced Search](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/User-Story:-Child-Care-Provider-Advanced-Search)
 
-### [View or Update Profile](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/User-Story:-View-or-Update-Profile)
+### [Child Care Provider Map Search](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/User-Story:-Child-Care-Provider-Map-Search)
 
-### [Log In or Register](https://github.com/mscws/cws-caseworker-parent-portal-documentation-documentation/cws-parent-portal.wiki/User-Story:-Log-in-or-Register)
+### [Schedule Service Provider Appointment](https://github.com/mscws/cws-caseworker-parent-portal-documentation/wiki/User-Story:-Schedule-Service-Provider-Appointment)
 
-### [Receive Messages](https://github.com/mscws/cws-caseworker-parent-portal-documentation-documentation/cws-parent-portal.wiki/User-Story:-Receive-Messages)
+### [EmailorCallChildCareProvider](https://github.com/mscws/cws-casweorker-parent-portal-documentation/wiki/User-Story:-Email-or-Call-Child-Care-Provider)
 
-### [Send or Reply to Message](https://github.com/mscws/cws-caseworker-parent-portal-documentation-documentation/cws-parent-portal.wiki/User-Story:-Send-or-Reply-to-Message)
+### [Multi-Language](https://github.com/taborda-cws-prototype/cws-parent-portal-documentation/wiki/User-Story:-Multi-Language)
 
-### [Find Foster Agencies in Zip](https://github.com/mscws/cws-caseworker-parent-portal-documentation/cws-parent-portal.wiki/User-Story:-View-Foster-Agencies-in-Zip)
+### [Cancel Button Top Menu](https://github.com/taborda-cws-prototype/cws-parent-portal-documentation/wiki/User-Story:-Cancel-Button-Top-Menu)
 
+### [Understanding Quality Star Ratings](https://github.com/taborda-cws-prototype/cws-parent-portal-documentation/wiki/User-Story:-Understanding-Quality-Star-Ratings)
+
+###[Sorting Through Quality Star Ratings Search Results](https://github.com/taborda-cws-prototype/cws-parent-portal-documentation/wiki/User-Story:-Sorting-Through-Quality-Star-Ratings-Search-Results)
