@@ -75,7 +75,7 @@ What does it take for the product owner to add or remove a feature from the serv
 **Checklist** |**What we did**
 :------------- |:-------------
 Member(s) of the team have experience building popular, high-traffic digital services | Most of our team members have been implementing high-traffic and mission-critical digital services
-Member(s) of the team have experience designing mobile and web applications | Our Visual Designer and Front End Web Developers have experience designing and implementing modern, responsive mobile and web applications.
+Member(s) of the team have experience designing mobile and web applications | Our Visual Designer and Front End Web Developer have experience designing and implementing modern, responsive mobile and web applications.
 Member(s) of the team have experience using automated testing frameworks | Our team members have implemented many projects using automated testing frameworks.
 Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment | Our team members have implemented many projects using modern development and DevOps techniques including continuous integration and continuous deployment.
 Member(s) of the team have experience securing digital services | Our team members have implemented many projects implementing modern security frameworks, such as SAML and OAuth.
