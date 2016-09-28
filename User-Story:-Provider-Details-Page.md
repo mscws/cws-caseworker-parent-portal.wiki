@@ -1,8 +1,8 @@
-# Child Care Home Page 
+# Provider Details Page 
 
 
 ## USER STORY
-### As a caseworker or parent, I need a State of Mississippi Home page so that I can begin my search for child care providers.
+### As a caseworker or parent, I would like to see more details about the provider so that I can make an informed decision.
 
 ## STATIC CONTENT
 
