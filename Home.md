@@ -25,6 +25,8 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 ## [Mobile UI Screenshots](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Mobile-UI-Screenshots)
 
 ## User Stories
+### [Child Care Provider Home Page](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Child-Care-Provider-Home-Page)
+
 ### [Child Care Provider Basic Search](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Child-Care-Provider-Basic-Search)
 	
 ### [Child Care Provider Advanced Search](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Child-Care-Provider-Advanced-Search)
