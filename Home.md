@@ -33,6 +33,8 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ### [Child Care Provider Map Search](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Child-Care-Provider-Map-Search)
 
+### [Provider Details Page] (https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Provider-Details-Page)
+
 ### [Schedule Service Provider Appointment](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Schedule-Service-Provider-Appointment)
 
 ### [Email or Call Child Care Provider](https://github.com/mscws/cws-casworker-parent-portal/wiki/User-Story:-Email-or-Call-Child-Care-Provider)
