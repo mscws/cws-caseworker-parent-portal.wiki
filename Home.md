@@ -45,4 +45,4 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ### [Understanding Quality Star Ratings](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Understanding-Quality-Star-Ratings)
 
-###[Sorting Through Quality Star Ratings Search Results](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Sorting-Through-Quality-Star-Ratings-Search-Results)
+###[Filtering and Sorting Search Results](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Filtering-and-Sorting-Search-Results)
