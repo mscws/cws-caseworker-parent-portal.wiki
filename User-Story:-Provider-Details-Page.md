@@ -14,3 +14,5 @@
 
 
 ## ACCEPTANCE CRITERIA
+1. Provider search screen user can see the details of each provider by clicking on more details.
+2. Provider more details displays details like Name, contact, capacity, address, licenses, rating etc.
