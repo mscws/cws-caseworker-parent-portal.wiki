@@ -14,3 +14,5 @@
 
 
 ## ACCEPTANCE CRITERIA
+1. From Home page user can initiate the search
+2. Home page support multiple language
