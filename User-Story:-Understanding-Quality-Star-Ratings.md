@@ -14,6 +14,6 @@
 
 
 ## ACCEPTANCE CRITERIA
-
+1. User should get the definitions of all the Quality star rating from search result page 
 
 
