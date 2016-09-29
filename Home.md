@@ -41,8 +41,6 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ### [Multi-Language](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Multi-Language)
 
-### [Cancel Button Top Menu](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Cancel-Button-Top-Menu)
-
 ### [Understanding Quality Star Ratings](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Understanding-Quality-Star-Ratings)
 
 ###[Filtering and Sorting Search Results](https://github.com/mscws/cws-caseworker-parent-portal/wiki/User-Story:-Filtering-and-Sorting-Search-Results)
