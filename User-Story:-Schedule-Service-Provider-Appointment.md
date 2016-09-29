@@ -14,6 +14,8 @@
 
 
 ## ACCEPTANCE CRITERIA
+1. User can schedule appointment from search result page for any provider
+2. User can book an appointment from more details page
 
 
 
