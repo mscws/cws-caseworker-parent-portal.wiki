@@ -14,6 +14,8 @@
 
 
 ## ACCEPTANCE CRITERIA
+1. Each page must contain multi language options
+2. User can change to different language (such as English, Spanish, Vietnamese, etc.) from any page
 
 
 
