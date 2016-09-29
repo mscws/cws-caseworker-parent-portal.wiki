@@ -89,7 +89,26 @@ Ensure that each project has clear, understandable instructions for setting up a
 Consider open source software solutions at every layer of the stack | Our entire application stack is open source. *(2i)* 
 **Key Questions** |**Answers**
 What is your development stack and why did you choose it? | Our stack is: Bootstrap, Javascript, Angular, jQuery, SASS, Font-awesome, JAWT, Guava, Gulp, WAVE, NGINX, Java, Dropwizard, Jetty, Jersey, Jackson, Hibernate ORM, Gradle, Flyway, PostgreSQL, GitHub, Jenkins, Docker, Protractor, Jasmine, Junit 4, and Mockito.
-Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications.
+Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications. PostgreSQL is used as database for the following reasons:
+1.	More profitable business models with wide-scale deployment.
+2.	No possibility of being audited for license compliance at any stage.
+3.	Flexibility to do concept research and trial deployments without needing to include additional licensing costs.
+Better support than the proprietary vendors
+In addition to our strong support offerings, we have a vibrant community of PostgreSQL professionals and enthusiasts that your staff can draw upon and contribute to.
+Significant saving on staffing costs
+It has been designed and created to have much lower maintenance and tuning requirements than the leading proprietary databases, yet still retain all of the features, stability, and performance.
+In addition to this, Training programs are generally regarded as being far more cost effective, manageable, and practical in the real world than that of the leading proprietary database vendors.
+Legendary reliability and stability
+Unlike many proprietary databases, it is extremely common for companies to report that PostgreSQL has never, ever crashed for them in several years of high activity operation.  Not even once.  It just works.
+Extensible
+The source code is available to all at no charge.  If your staff have a need to customize or extend PostgreSQL in any way then they are able to do so with a minimum of effort, and with no attached costs.  This is complemented by the community of PostgreSQL professionals and enthusiasts around the globe that also actively extend PostgreSQL on a daily basis.
+
+
+Cross platform
+PostgreSQL is available for almost every brand of UNIX (34 platforms with the latest stable release), and Windows compatibility is available via the Cygwin framework. Native Windows compatibility is also available with version 8.0 and above.
+Designed for high volume environments
+We use a multiple row data storage strategy called MVCC to make PostgreSQL extremely responsive in high volume environments.  The leading proprietary database vendor uses this technology as well, for the same reasons.
+
 How long does it take for a new team member to start developing? | Less than an hour.
 
 ## Play 9: Deploy in a flexible hosting environment
