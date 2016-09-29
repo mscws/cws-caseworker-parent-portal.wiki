@@ -89,7 +89,8 @@ Ensure that each project has clear, understandable instructions for setting up a
 Consider open source software solutions at every layer of the stack | Our entire application stack is open source. *(2i)* 
 **Key Questions** |**Answers**
 What is your development stack and why did you choose it? | Our stack is: Bootstrap, Javascript, Angular, jQuery, SASS, Font-awesome, JAWT, Guava, Gulp, WAVE, NGINX, Java, Dropwizard, Jetty, Jersey, Jackson, Hibernate ORM, Gradle, Flyway, PostgreSQL, GitHub, Jenkins, Docker, Protractor, Jasmine, Junit 4, and Mockito.
-Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications. How long does it take for a new team member to start developing? | Less than an hour.
+Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications. 
+How long does it take for a new team member to start developing? | Less than an hour.
 
 ## Play 9: Deploy in a flexible hosting environment
 We deployed to Amazon Web Services (AWS), which supports all of these aspects.  *(2j)*
