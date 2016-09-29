@@ -14,6 +14,8 @@
 
 
 ## ACCEPTANCE CRITERIA
+1. Basic search support MAP view search
+2. Search result display Map view in which user can locate nearby providers.
 
 
 
