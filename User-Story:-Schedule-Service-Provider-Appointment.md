@@ -2,7 +2,7 @@
 
 
 ## USER STORY
-### As a caseworker or parent, I would like to schedule my service provider appointment based on the availability of slots.
+### As a caseworker or parent, I would like to schedule a service provider appointment for a child so that we can further assess the provider..
 
 ## STATIC CONTENT
 
