@@ -76,6 +76,40 @@ Search results can be further filtered to customize your view. You can filter re
   * If you selected **List View**, the List of Providers page appears.
   * If you selected **Map View**, the map view of providers appears.
 
+### To find childcare providers using an advanced search:
+
+1. On the Search For Childcare Providers page, enter any optional basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
+2. Click **Advanced Search >**. Additional advanced search fields appear.
+3. (Optional): Select **Yes** or **No** to indicate whether handicapped accessibility is required.
+4. (Optional): Select **Full time** or **Part time** to indicate the time of service preferred.
+5. (Optional): Select the desired age group by moving the sliders or entering an age group range.
+6. (Optional): Select one or more special needs.
+7. (Optional): To start again selecting your search criteria, click **Reset**. 
+8. Click **Search**. The List of Providers page appears.
+
+### To view search results by list:
+
+1. Select **List View** to view a list of childcare providers that meet your search criteria. 
+2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
+3. (Optional): Click **More Details** to view additional details for a selected provider, including a description of services provided and customer testimonials.
+4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with childcare provider.
+5. (Optional): Click the **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to childcare provider.
+6. (Optional): Click **Learn about Star Ratings **to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
+7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
+
+### To view search results by map:
+
+1. Select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
+2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
+3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
+4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
+
+
+
+
+
+
+
 
 
 For a suggested testing workflow, please see this [page](https://github.com/taborda-cws-prototype/cws-parent-portal/wiki/Suggested-Testing-Workflow).
