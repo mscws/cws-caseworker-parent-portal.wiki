@@ -142,7 +142,7 @@ If you’d like to follow up with a potential childcare provider in person, it�
 
 ## Conclusion
 
-Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality childcare providers who meet your specific needs in your vicinity and throughout the state. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
+Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality childcare providers who meet your specific needs throughout the state. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
 
 
 
