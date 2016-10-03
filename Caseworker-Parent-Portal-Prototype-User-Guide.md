@@ -94,7 +94,7 @@ Search results can be further filtered to customize your view. You can filter re
 3. (Optional): Click **More Details** to view additional details for a selected provider, including a description of services provided and customer testimonials.
 4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with childcare provider.
 5. (Optional): Click the **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to childcare provider.
-6. (Optional): Click **Learn about Star Ratings **to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
+6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
 ### To view search results by map:
@@ -122,6 +122,28 @@ It’s easy to send an email from this website to a childcare provider to commun
 10. Click **OK**. You are returned to the List of Providers page.
 
 ## Book an appointment with childcare provider
+
+If you’d like to follow up with a potential childcare provider in person, it’s easy to request an appointment with a specific provider directly from this website. Easy communication allows you to quickly gather the information you need to make an informed childcare provider choice.
+
+### To book an appointment with a childcare provider:
+
+1. On the Search For Childcare Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
+2. Select **List View**.
+3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
+4. Click **Search**. 
+5. Click **Book Appointment** to request an appointment with a selected childcare provider. The Book an Appointment page appears.
+6. Type your First Name, Last Name, Address (including City, County, State, and Zip Code), Email ID, and Telephone Number in the boxes provided.
+7. Select or type a Date when you would like to book an appointment (Choose Date).
+8. Select the Number of Children for which childcare is needed.
+9. (Optional): To clear and reset previously entered information, click **Reset**. 
+10. (Optional): To cancel booking an appointment, click **Cancel**.
+11. Click **Request Appointment**. A message appears confirming that your request for an appointment has been received and someone will be in touch with you shortly.
+12. Click **OK**. You are returned to the List of Providers page.
+
+## Conclusion
+
+Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality childcare providers who meet your specific needs in your vicinity and throughout the state. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
+
 
 
 
