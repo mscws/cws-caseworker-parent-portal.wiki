@@ -104,6 +104,27 @@ Search results can be further filtered to customize your view. You can filter re
 3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
+## Send an email to childcare provider
+
+It’s easy to send an email from this website to a childcare provider to communicate directly with the provider and gather additional information. Email communication is a useful tool to help you make an informed choice regarding the suitability of a childcare provider.
+
+### To send an email to a childcare provider:
+
+1. On the Search For Childcare Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
+2. Select **List View**.
+3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
+4. Click **Search**. 
+5. Click the **envelope icon** to compose and send an email message to a selected childcare provider. The Compose Message page appears.
+6. Type from whom this message is sent (From), Subject, and Message in the boxes provided.
+7. (Optional): Click **Save as Draft** to save your message without sending it. You can return to the message later to update and/or send it.
+8. (Optional): Click **Cancel** to cancel this message.
+9. Click **Send** to send your message to the childcare provider. A message appears confirming that your email has been sent successfully.
+10. Click **OK**. You are returned to the List of Providers page.
+
+## Book an appointment with childcare provider
+
+
+
 
 
 
