@@ -20,7 +20,7 @@ o	Automated unit testing checked into GitHub at same time as related code
 •	User interface and functionality validated on desktop and mobile device
 •	Design components such as wireframes and UI components checked into GitHub
 
-#### DevOps
+## DevOps
 
 •	Docker files checked into GitHub
 •	Deployment process defined in GitHub wiki
