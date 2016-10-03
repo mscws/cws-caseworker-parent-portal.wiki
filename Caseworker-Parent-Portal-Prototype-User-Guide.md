@@ -1,7 +1,86 @@
-## User Guide
-This guide is intended to help first-time users through the registration process and provide an overview of the basic features. For a suggested testing workflow, please see this [page](https://github.com/taborda-cws-prototype/cws-parent-portal/wiki/Suggested-Testing-Workflow).
+# User Guide
+This User Guide is intended to help first-time users easily search and find quality childcare providers as part of the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. It provides an overview of the basic tasks you will perform as a parent or caseworker to help you choose the best provider for a child. 
 
-### URL
+## Welcome
+
+Welcome to the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. As a caseworker or parent, choosing the best childcare provider is essential to the growth and well-being of any child in your care. It’s imperative that you have tools that enable you to quickly and easily locate quality childcare providers in your vicinity and throughout the state. You may have special needs or preferences that you’d like a provider to accommodate. 
+
+This website will enable you to quickly and easily locate childcare providers based on criteria you enter, and view your results based on what’s most important to you. You can also communicate with specific providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as you desire.
+
+## Access the website
+
+To access the Childcare Provider Search website, go to https://xxx.xxx.xxx. You can use this website from any device, including a desktop computer, tablet, or smartphone.
+
+## Select language
+
+It’s important to be able to search for childcare providers using a variety of languages to assist and support multilingual populations. This website makes it easy to search for childcare providers using multiple languages.
+
+### To select a language:
+
+At the top of a page, select a preferred language from the list. You can select a preferred language on any page.
+
+## Report an issue
+
+You can report an issue found within the website or associated documentation at any time.
+
+### To report an issue:
+
+1. At the bottom of a page, click **Report Issues**. The Report Issues page appears.
+2. Select **Call Us** or **Email Us**.
+3. Click **OK**. A message appears confirming that your request has been received.
+
+## Cancel action
+
+You can easily stop a search or cancel an action at any time. Simply click Cancel on any page to return to the previous page.
+
+### To cancel an action:
+
+At the bottom of a page, click **Cancel**. You are returned to the previous page with no action taken.
+
+## Find childcare providers
+
+As a caseworker or parent, you must be able to quickly and easily locate appropriate childcare providers that meet your specific needs in order to choose the best provider for a child. This website allows you to quickly search for childcare providers statewide using specific criteria tailored to your needs.
+
+You can search for childcare providers using two search methods:
+
+* Basic
+* Advanced
+
+Finding childcare providers using a basic search allows you to search by county, city, provider type, and/or quality star rating to locate childcare providers who meet your selected criteria. Alternatively, you can also enter a specific provider name to display the record for a specific childcare provider.
+
+Finding childcare providers using an advanced search allows you to enter additional search criteria, including preferences regarding:
+
+* Handicapped accessibility
+* Full or part-time service
+* Age group
+* Special needs
+
+You can also view your search results using two methods:
+
+* List view
+* Map view
+
+Viewing a **list** of childcare providers displays the provider name, provider type, address, county, city, phone number, provider capacity, license status, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with any provider who has a five-star quality rating.
+
+Viewing a **map** view of childcare providers displays the geographic location of providers on a map in relation to your location.
+
+Search results can be further filtered to customize your view. You can filter results by provider type, quality star rating, and, license status, as applicable.
+
+### To find childcare providers using a basic search:
+
+1. You begin your search on the Search For Childcare Providers page. Enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
+2. Select **List View** or **Map View** to indicate how to show results.
+3. (Optional): To perform an advanced search for childcare providers, click Advanced Search >. Additional advanced search fields appear. See Find childcare providers using an advanced search.
+4. (Optional): To start again selecting your search criteria, click **Reset**. 
+5. Click **Search**.
+  * If you selected **List View**, the List of Providers page appears.
+  * If you selected **Map View**, the map view of providers appears.
+
+
+
+For a suggested testing workflow, please see this [page](https://github.com/taborda-cws-prototype/cws-parent-portal/wiki/Suggested-Testing-Workflow).
+
+## URL
 [http://parentportal.tabordasolutions.net/](http://parentportal.tabordasolutions.net/)
 
 ### Create Profile
