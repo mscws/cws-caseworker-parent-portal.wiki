@@ -56,7 +56,7 @@ How long does it take for a production deployment? | Our automated continuous in
 Which version control system is being used? | GitHub
 How are bugs tracked and tickets issued? What tool is used? | Pivotal Tracker
 How is the feature backlog managed? What tool is used? | The feature backlog is managed during the Product Backlog Refinement meeting. This is a workshop or series of workshops where the top priority backlog items are discussed and analyzed. Techniques such as User Stories and Lean Requirements are used to bring items to meet the Definition of Done. Pivotal Tracker.
-How often do you review and reprioritize the feature and bug backlog? | We conduct Product Backlog Refinement meetings twice a week on Tuesdays and Thursdays for about 2 hours per meeting.
+How often do you review and re-prioritize the feature and bug backlog? | We conduct Product Backlog Refinement meetings twice a week on Tuesdays and Thursdays for about 2 hours per meeting.
 How do you collect user feedback during development? How is that feedback used to improve the service?	| Notes taken during focus group sessions and via the feedback feature in the InVision prototyping tool. Demoing the product to end users affords you the opportunity to capture their feedback in either new features/user stories, making appropriate changes to existing user stories or removing existing features/user stories.
 At each stage of usability testing, which gaps were identified in addressing user needs?	| Users identified inefficiencies and confusing paths in the early workflow design. Subsequent iterations improved that flow, and user testing verified the changes were effective.
 
@@ -66,7 +66,7 @@ At each stage of usability testing, which gaps were identified in addressing use
 :------------- |:-------------
 A product owner has been identified | Christopher Cox was identified as the product owner
 All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Chris was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype. *(2a)*
-The product owner has a product management background with technical experience to assess alternatives and weigh tradeoffs | Chris has over 16 years of technical and product management experience implementing and managing product development engagements.
+The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Chris has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
 **Key Questions** |**Answers**
 Who is the product owner?	| Christopher Cox
 What does it take for the product owner to add or remove a feature from the service? | Christopher prioritized work through product backlog grooming and sprint planning. 
