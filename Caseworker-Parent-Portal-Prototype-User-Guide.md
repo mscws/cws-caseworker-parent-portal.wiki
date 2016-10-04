@@ -1,6 +1,22 @@
 # User Guide
 This User Guide is intended to help first-time users easily search and find quality childcare providers as part of the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. It provides an overview of the basic tasks you will perform as a parent or caseworker to help you choose the best provider for a child. 
 
+This User Guide includes the following topics:
+
+* Welcome
+* Access the website
+* Select language
+* Report an issue
+* Cancel action
+* Find childcare providers
+  * Find childcare providers using a basic search
+  * Find childcare providers using an advanced search
+  * View search results by list
+  * View search results by map
+* Send an email to childcare provider
+* Book an appointment with a childcare provider
+* Conclusion
+
 ## Welcome
 
 Welcome to the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. As a caseworker or parent, choosing the best childcare provider is essential to the growth and well-being of any child in your care. It’s imperative that you have tools that enable you to quickly and easily locate quality childcare providers in your vicinity and throughout the state. You may have special needs or preferences that you’d like a provider to accommodate. 
