@@ -5,14 +5,14 @@
 ### As a caseworker, the child care provider systems should support multi-languages (such as English, Spanish, Vietnamese, etc.) so that we are able to help and communicate via web with different nationalities.
 
 ## FORM FIELDS
--	Language 
-o	Field label: None
-o	Drop-down: Language
-o	Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
+* Language 
+* * Field label: None
+* * Drop-down: Language
+* * Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
 
 
 ## ACTIONS
-o	Action: Translates and Changes the text on webpage to the selected language in the dropdown.
+* Action: Translates and Changes the text on webpage to the selected language in the dropdown.
 
 
 
