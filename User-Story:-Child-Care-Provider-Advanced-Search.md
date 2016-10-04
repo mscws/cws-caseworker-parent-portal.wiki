@@ -28,11 +28,11 @@
 * Age Group
   * Field Label 1: Age Group.
   * Field Type: Slider.
-  * Field Options: Lower Limit of slider 0 yrs.- 18 yrs. (Upper Limit)
+  * Field Options: Lower Limit of slider 0 yrs. - 18 yrs. (Upper Limit)
   * Default Value: 7 yrs. -15 yrs.
   * Field Label 2: None (Display Only field)
   * Field Type: Text Box
-  * Default Value: 7 yrs. - 15 yrs.(Value selected from slider)
+  * Default Value: 7 yrs. - 15 yrs. (Value selected from slider)
 
 * Special Needs
   * Field label 1: Emotionally Disturbed.
