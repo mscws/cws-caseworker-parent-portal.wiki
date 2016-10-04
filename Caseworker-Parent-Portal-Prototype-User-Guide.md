@@ -13,7 +13,7 @@ This User Guide includes the following topics:
   * Find childcare providers using an advanced search
   * View search results by list
   * View search results by map
-* Send an email to childcare provider
+* Send an email to a childcare provider
 * Book an appointment with a childcare provider
 * Conclusion
 
@@ -66,9 +66,9 @@ You can search for childcare providers using two search methods:
 * Basic
 * Advanced
 
-Finding childcare providers using a basic search allows you to search by county, city, provider type, and/or quality star rating to locate childcare providers who meet your selected criteria. Alternatively, you can also enter a specific provider name to display the record for a specific childcare provider.
+Finding childcare providers using a **basic** search allows you to search by county, city, provider type, and/or quality star rating to locate childcare providers who meet your selected criteria. Alternatively, you can also enter a specific provider name to display the record for a specific childcare provider.
 
-Finding childcare providers using an advanced search allows you to enter additional search criteria, including preferences regarding:
+Finding childcare providers using an **advanced** search allows you to enter additional search criteria, including preferences regarding:
 
 * Handicapped accessibility
 * Full or part-time service
@@ -84,7 +84,7 @@ Viewing a **list** of childcare providers displays the provider name, provider t
 
 Viewing a **map** view of childcare providers displays the geographic location of providers on a map in relation to your location.
 
-Search results can be further filtered to customize your view. You can filter results by provider type, quality star rating, and, license status, as applicable.
+Search results can be further filtered to customize your view. You can filter results by provider type, quality star rating and license status, as applicable.
 
 ### To find childcare providers using a basic search:
 
@@ -113,11 +113,11 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To view search results by list:
 
-1. Select **List View** to view a list of childcare providers that meet your search criteria. 
+1. On the Search For Childcare Providers page, select **List View** to view a list of childcare providers that meet your search criteria. 
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **More Details** to view additional details for a selected provider, including a description of services provided and customer testimonials.
-4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with childcare provider.
-5. (Optional): Click the **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to childcare provider.
+4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with a childcare provider.
+5. (Optional): Click the **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
@@ -125,14 +125,14 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To view search results by map:
 
-1. Select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
+1. On the Search For Childcare Providers page, select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
 ![View Map screen]()
 
-## Send an email to childcare provider
+## Send an email to a childcare provider
 
 It’s easy to send an email from this website to a childcare provider to communicate directly with the provider and gather additional information. Email communication is a useful tool to help you make an informed choice regarding the suitability of a childcare provider.
 
@@ -151,7 +151,7 @@ It’s easy to send an email from this website to a childcare provider to commun
 
 ![Compose Message screen]()
 
-## Book an appointment with childcare provider
+## Book an appointment with a childcare provider
 
 If you’d like to follow up with a potential childcare provider in person, it’s easy to request an appointment with a specific provider directly from this website. Easy communication allows you to quickly gather the information you need to make an informed childcare provider choice.
 
@@ -174,7 +174,7 @@ If you’d like to follow up with a potential childcare provider in person, it�
 
 ## Conclusion
 
-Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality childcare providers who meet your specific needs throughout the state. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
+Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality childcare providers throughout the state who meet your specific needs. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
 
 
 
