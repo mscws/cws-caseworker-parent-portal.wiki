@@ -1,14 +1,17 @@
-The Unisys MS CWS prototype is hosted within Amazon AWS. We utilize the FedRAMP certified Amazon AWS US-WEST-2 environment located in a data center in Oregon. We have deployed the prototype across two AWS availability Zones. Availability Zones are isolated regions within the same data center connected by a low latency network fabric. Availability Zones create the ability to continue system operations even in the event of major infrastructure event. Depending on the availability requirements of our production systems, Unisys also has the experience to deploy infrastructure across multiple regions (data centers).
+We have utilized a hybrid cloud platform for the development of the CWS prototype. We have chosen GitHub as the code repository and used on-premises cloud infrastructure (VMWare) for the continuous integration, test environment, monitoring. The production deployment is on AWS cloud (EC2). 
 
-The diagram below provides and overview of the infrastructure utilized to support the working prototype. In addition to the application environment, we also have deployed a continuous integration server to support automated build, test and deployments.
+_**The Unisys MS CWS prototype is hosted within Amazon AWS. We utilize the **_FedRAMP certified Amazon AWS US-WEST-2 _**environment located in a data center in Oregon. We have deployed the prototype across two AWS availability Zones. Availability Zones are isolated regions within the same data center connected by a low latency network fabric. Availability Zones create the ability to continue system operations even in the event of major infrastructure event. Depending on the availability requirements of our production systems, Unisys also has the experience to deploy infrastructure across multiple regions (data centers).**_
 
-![Taborda Infrastructure Architecture](https://github.com/taborda-cws-prototype/cws-parent-portal/blob/master/designs/ADQP-InfrastructureArchitecture.png))
+The diagram below provides and overview of the infrastructure utilized to support the development and deployment of the working prototype. 
 
-A high level description of the application deployment is provided below:
+<<Infra diagram goes here>>
 
-* The AWS Internet Gateway receives and HTTP/HTTPS requests. The Gateway provides security functions and also acts a load balancer between the application deployments across the AWS Availability Zones.
-* Requests are received by NGINX (HTTP Server) supporting the front end JavaScript based application and RESTful based API calls to the backend (server side) application.
-* The application servers (Dropwizard) receive API calls and provide business and data access services. The API layer is integrated with our PostgreSQL database and the CHHSA Open Data Portal (Socrata Open Data API - SODA)
-* Data stored witin a PostgreSQL RDBMS backend.
+As depicted in the diagram, we have deployed the following environments: 
 
-Our infrastructure is supported by continuous monitoring supplied by Amazon AWS. In the event a server component fails, AWS will route traffic to the available path and restart the failed component. Due to our use of a RESTful based architecture server component restart is rapid and its stateless architecture promotes continued operations. 
+* Code Repository [GitHub public]
+* Continuous Integration Environment (includes server and agents) [on-premises cloud infrastructure]
+* Nexus Repository Server [on-premises cloud infrastructure]
+* Application and environment monitoring server (Vanda appliance and Nagios) [on-premises cloud infrastructure]
+* QA Environment [on-premises cloud infrastructure]
+* Production Environment [AWS EC2]
+
