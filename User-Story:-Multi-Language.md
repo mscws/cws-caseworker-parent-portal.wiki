@@ -7,8 +7,8 @@
 ## FORM FIELDS
 * Language 
 * * Field label: None
-* * Drop-down: Language
-* * Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
+* - Drop-down: Language
+* - Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
 
 
 ## ACTIONS
