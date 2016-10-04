@@ -4,58 +4,60 @@
 ## USER STORY
 ### As a caseworker or parent, I would like to perform a advanced search for child care providers so that I can choose the best provider for a child.
 
-STATIC CONTENT
+## STATIC CONTENT
 
--	Logo
--	App Name (Logo): Department of Human Services
--	Visual screen elements
--	Screen Message:
+* Logo
+* App Name (Logo): Department of Human Services
+* Visual screen elements
+* Screen Message:
 
-FORM FIELDS
+## FORM FIELDS
 
--	Handicapped Accessibility required?
-o	Field label: Handicapped Accessibility required?
-o	Field Type: Radio Button.
-o	Field Options: Yes / No
-o	Default Value: None
--	Time of Service Preferred
-o	Field label: Time of Service Preferred
-o	Field Type: Radio Button.
-o	Field Options: Full Time /Part Time
-o	Default Value: None
--	Age Group
-o	Field Label 1: Age Group.
-o	Field Type: Slider.
-o	Field Options: Lower Limit of slider 0 yrs.- 18 yrs. (Upper Limit)
-o	Default Value: 7yrs -15yrs.
-o	Field Label 2: None (Display Only field)
-o	Field Type: Text Box
-o	Default Value: 7 yrs-15yrs.(Value selected from slider)
+* Handicapped Accessibility required?
+  * Field label: Handicapped Accessibility required?
+  * Field Type: Radio Button.
+  * Field Options: Yes / No
+  * Default Value: None
 
--	Special Needs
-o	Field label 1: Emotionally Disturbed.
-o	Field Type: Multi-select.
-o	Field label 2: Emotionally Impaired.
-o	Field Type: Multi-select.
-o	Field label 3: Hearing Impaired.
-o	Field Type: Multi-select.
-o	Field label 4: Mentally Impaired
-o	Field Type: Multi-select.
-o	Field label 5 – Intellectual Disability.
-o	Field Type: Multi-select.
+* Time of Service Preferred
+  * Field label: Time of Service Preferred
+  * Field Type: Radio Button.
+  * Field Options: Full Time /Part Time
+  * Default Value: None
 
--	Email Address – Required
-o	Field label: Email Address
-o	Representation: Bold blue or Red with an asterisk as per design standard.
-o	Textbox limit: none
-o	Textbox validation: Must be valid email format
-o	Error message: Please enter your email address. (Example: john@example.com)
+* Age Group
+  * Field Label 1: Age Group.
+  * Field Type: Slider.
+  * Field Options: Lower Limit of slider 0 yrs.- 18 yrs. (Upper Limit)
+  * Default Value: 7 yrs. -15 yrs.
+  * Field Label 2: None (Display Only field)
+  * Field Type: Text Box
+  * Default Value: 7 yrs. - 15 yrs.(Value selected from slider)
 
-BUTTONS & LINKS
+* Special Needs
+  * Field label 1: Emotionally Disturbed.
+  * Field Type: Multi-select.
+  * Field label 2: Emotionally Impaired.
+  * Field Type: Multi-select.
+  * Field label 3: Hearing Impaired.
+  * Field Type: Multi-select.
+  * Field label 4: Mentally Impaired
+  * Field Type: Multi-select.
+  * Field label 5 – Intellectual Disability.
+  * Field Type: Multi-select.
 
--	Register 
-o	Label: Register
-o	Action: Submits form and takes user to the Home screen.
+* Email Address – Required
+  * Field label: Email Address
+  * Representation: Bold blue or Red with an asterisk as per design standard.
+  * Textbox limit: none
+  * Textbox validation: Must be valid email format
+  * Error message: Please enter your email address. (Example: john@example.com)
+
+## BUTTONS & LINKS
+
+* Register 
+  * Label: Register
+  * Action: Submits form and takes user to the Home screen.
 
 
 ## ACCEPTANCE CRITERIA
