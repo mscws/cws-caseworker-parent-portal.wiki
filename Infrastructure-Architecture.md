@@ -4,7 +4,7 @@ _**The Unisys MS CWS prototype is hosted within Amazon AWS. We utilize the **_Fe
 
 The diagram below provides and overview of the infrastructure utilized to support the development and deployment of the working prototype. 
 
-<<Infra diagram goes here>>
+<Infra diagram goes here>
 
 As depicted in the diagram, we have deployed the following environments: 
 
