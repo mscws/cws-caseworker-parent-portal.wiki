@@ -151,8 +151,6 @@ It’s easy to send an email from this website to a childcare provider to commun
 9. Click **Send** to send your message to the childcare provider. A message appears confirming that your email has been sent successfully.
 10. Click **OK**. You are returned to the List of Providers page.
 
-![Compose Message screen]()
-
 ## Book an appointment with a childcare provider
 
 If you’d like to follow up with a potential childcare provider in person, it’s easy to request an appointment with a specific provider directly from this website. Easy communication allows you to quickly gather the information you need to make an informed childcare provider choice.
