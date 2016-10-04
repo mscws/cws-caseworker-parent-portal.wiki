@@ -35,6 +35,8 @@ It’s important to be able to search for childcare providers using a variety of
 
 At the top of a page, select a preferred language from the list. You can select a preferred language on any page.
 
+![Basic Search screen]()
+
 ## Report an issue
 
 You can report an issue found within the website or associated documentation at any time.
@@ -44,6 +46,8 @@ You can report an issue found within the website or associated documentation at 
 1. At the bottom of a page, click **Report Issues**. The Report Issues page appears.
 2. Select **Call Us** or **Email Us**.
 3. Click **OK**. A message appears confirming that your request has been received.
+
+![Contact Us screen]()
 
 ## Cancel action
 
@@ -92,6 +96,8 @@ Search results can be further filtered to customize your view. You can filter re
   * If you selected **List View**, the List of Providers page appears.
   * If you selected **Map View**, the map view of providers appears.
 
+![Basic Search screen]()
+
 ### To find childcare providers using an advanced search:
 
 1. On the Search For Childcare Providers page, enter any optional basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
@@ -103,6 +109,8 @@ Search results can be further filtered to customize your view. You can filter re
 7. (Optional): To start again selecting your search criteria, click **Reset**. 
 8. Click **Search**. The List of Providers page appears.
 
+![Advanced Search screen]()
+
 ### To view search results by list:
 
 1. Select **List View** to view a list of childcare providers that meet your search criteria. 
@@ -113,12 +121,16 @@ Search results can be further filtered to customize your view. You can filter re
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
+![View List screen]()
+
 ### To view search results by map:
 
 1. Select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
+
+![View Map screen]()
 
 ## Send an email to childcare provider
 
@@ -136,6 +148,8 @@ It’s easy to send an email from this website to a childcare provider to commun
 8. (Optional): Click **Cancel** to cancel this message.
 9. Click **Send** to send your message to the childcare provider. A message appears confirming that your email has been sent successfully.
 10. Click **OK**. You are returned to the List of Providers page.
+
+![Compose Message screen]()
 
 ## Book an appointment with childcare provider
 
@@ -155,6 +169,8 @@ If you’d like to follow up with a potential childcare provider in person, it�
 10. (Optional): To cancel booking an appointment, click **Cancel**.
 11. Click **Request Appointment**. A message appears confirming that your request for an appointment has been received and someone will be in touch with you shortly.
 12. Click **OK**. You are returned to the List of Providers page.
+
+![Book Appointment screen]()
 
 ## Conclusion
 
