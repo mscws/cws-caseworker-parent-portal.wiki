@@ -157,6 +157,8 @@ If youâ€™d like to follow up with a potential childcare provider in person, itâ€
 
 ### To book an appointment with a childcare provider:
 
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Book%20apmt%20border.png]]
+
 1. On the Search For Childcare Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View**.
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
@@ -169,8 +171,6 @@ If youâ€™d like to follow up with a potential childcare provider in person, itâ€
 10. (Optional): To cancel booking an appointment, click **Cancel**.
 11. Click **Request Appointment**. A message appears confirming that your request for an appointment has been received and someone will be in touch with you shortly.
 12. Click **OK**. You are returned to the List of Providers page.
-
-![Book Appointment screen]()
 
 ## Conclusion
 
