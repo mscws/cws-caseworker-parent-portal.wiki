@@ -5,7 +5,6 @@
 ### As a caseworker or parent, I would like to perform a advanced search for child care providers so that I can choose the best provider for a child.
 
 ## STATIC CONTENT
-
 * Logo
 * App Name (Logo): Department of Human Services
 * Visual screen elements
@@ -28,36 +27,32 @@
 * Age Group
   * Field Label 1: Age Group.
   * Field Type: Slider.
-  * Field Options: Lower Limit of slider 0 yrs. - 18 yrs. (Upper Limit)
-  * Default Value: 7 yrs. -15 yrs.
+  * Field Options: Lower Limit of slider 0 yrs - 18 yrs. (Upper Limit)
+  * Default Value: 7 yrs. - 15 yrs.
   * Field Label 2: None (Display Only field)
   * Field Type: Text Box
   * Default Value: 7 yrs. - 15 yrs. (Value selected from slider)
 
 * Special Needs
   * Field label 1: Emotionally Disturbed.
-  * Field Type: Multi-select.
+  * Field Type: Multiselect.
   * Field label 2: Emotionally Impaired.
-  * Field Type: Multi-select.
+  * Field Type: Multiselect.
   * Field label 3: Hearing Impaired.
-  * Field Type: Multi-select.
+  * Field Type: Multiselect.
   * Field label 4: Mentally Impaired
-  * Field Type: Multi-select.
+  * Field Type:Multiselect.
   * Field label 5 – Intellectual Disability.
-  * Field Type: Multi-select.
+  * Field Type: Multiselect.
 
-* Email Address – Required
-  * Field label: Email Address
-  * Representation: Bold blue or Red with an asterisk as per design standard.
-  * Textbox limit: none
-  * Textbox validation: Must be valid email format
-  * Error message: Please enter your email address. (Example: john@example.com)
 
 ## BUTTONS & LINKS
-
-* Register 
-  * Label: Register
-  * Action: Submits form and takes user to the Home screen.
+* Reset
+  * Label: Reset
+  * Action: Resets all the values set prior.
+* Search
+  * Label: Search
+  * Action: Fetches results based on the selected criteria.
 
 
 ## ACCEPTANCE CRITERIA
