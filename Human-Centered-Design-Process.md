@@ -45,10 +45,10 @@ b. Building affordances which are easily discoverable and usable in those contex
 
 A lot. In fact almost 80% of design decisions were made building/rebuilding, repositioning controls on various interfaces. The low fidelity went through a big range of iteration from ver 0.1 to 1.5. That thats the time we were totally confident about the workflows, the interaction elements, the information hierarchy, the implicit requirements of the end users.
 
-Interviews
+## Interviews
 
 1:1 and group interviews were used to gain insight into what the users want. We included one real case worker and a few staff members that are not participating on the project. In order to simulate target audience members, the staff were given the list of requirements from the RFI: “The working prototype will be an application that will allow parents of foster kids to establish and manage their profile, and view children's residential facilities in their zip code, and communicate with the case worker via a private inbox. The working prototype will access open data through the HHS API to retrieve data about foster family agency locations that are nearby.”
 
-Defining the Audience (User Research)
+## Defining the Audience (User Research)
 
 We developed 4 user personas for basic audience types based on the user research conducted by the product owner.
