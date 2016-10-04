@@ -29,7 +29,7 @@ To access the Childcare Provider Search website, go to http://192.62.156.35:8080
 
 ## Select language
 
-It’s important to be able to search for childcare providers using a variety of languages to assist and support multilingual populations. This website makes it easy to search for childcare providers using multiple languages.
+It’s important to be able to search for childcare providers using multiple languages to assist and support multilingual populations. This website makes it easy to search for childcare providers using multiple languages.
 
 ### To select a language:
 
