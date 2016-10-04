@@ -1,1 +1,4 @@
-* Note: When designing your multi-lingual website, it is important to realize that the font size you chose for your default language may not be suitable for all languages. Different languages such as Chinese, Japanese and Arabic might be difficult to read at font sizes that are suitable for English, French and German languages.
+* NOTE: When designing your multi-lingual website, it is important to realize that the font size you chose for your default language may not be suitable for all languages. Different languages such as Chinese, Japanese and Arabic might be difficult to read at font sizes that are suitable for English, French and German languages.
+
+* NOTE: Some artifacts were checked in later due to infrastructure being built in parallel with the human-centered design process.
+
