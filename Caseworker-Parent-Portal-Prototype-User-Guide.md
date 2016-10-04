@@ -119,7 +119,7 @@ Search results can be further filtered to customize your view. You can filter re
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **More Details** to view additional details for a selected provider, including a description of services provided and customer testimonials.
 4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with a childcare provider.
-5. (Optional): Click the [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]]  **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
+5. (Optional): Click [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]]  **(email icon)** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
@@ -144,7 +144,7 @@ It’s easy to send an email from this website to a childcare provider to commun
 2. Select **List View**.
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. Click **Search**. 
-5. Click the **envelope icon** to compose and send an email message to a selected childcare provider. The Compose Message page appears.
+5. Click [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]] **(email icon)** to compose and send an email message to a selected childcare provider. The Compose Message page appears.
 6. Type from whom this message is sent (From), Subject, and Message in the boxes provided.
 7. (Optional): Click **Save as Draft** to save your message without sending it. You can return to the message later to update and/or send it.
 8. (Optional): Click **Cancel** to cancel this message.
