@@ -51,7 +51,7 @@ You can report an issue found within the website or associated documentation at 
 
 ## Cancel action
 
-You can easily stop a search or cancel an action at any time. Simply click **Cancel** to return to the previous page.
+You can easily stop or cancel an action at any time. Simply click **Cancel** to return to the previous page.
 
 ### To cancel an action:
 
@@ -80,11 +80,11 @@ You can also view your search results using two methods:
 * List view
 * Map view
 
-Viewing a **list** of childcare providers displays the provider name, provider type, address, county, city, phone number, provider capacity, license status, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with any provider who has a five-star quality rating.
+Viewing a **list** of childcare providers displays the provider name, provider type, phone number, city, county, zip code, capacity, license type, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with a provider.
 
 Viewing a **map** view of childcare providers displays the geographic location of providers on a map in relation to your location.
 
-Search results can be further filtered to customize your view. You can filter results by provider type, quality star rating and license status, as applicable.
+Search results can be further filtered to customize your view. You can filter results by provider type, quality star rating, and license type, as applicable.
 
 ### To find childcare providers using a basic search:
 
@@ -95,8 +95,8 @@ Search results can be further filtered to customize your view. You can filter re
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. (Optional): To start again selecting your search criteria, click **Reset**. 
 5. Click **Search**.
-  * If you selected **List View**, the List of Providers page appears.
-  * If you selected **Map View**, the map view of providers appears.
+  * If you selected **List View**, a list of providers appears.
+  * If you selected **Map View**, a map of providers appears.
 
 ### To find childcare providers using an advanced search:
 
@@ -105,7 +105,7 @@ Search results can be further filtered to customize your view. You can filter re
 1. On the Search For Childcare Providers page, enter any optional basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
 2. Click **Advanced Search >**. Additional advanced search fields appear.
 3. (Optional): Select **Yes** or **No** to indicate whether handicapped accessibility is required.
-4. (Optional): Select **Full time** or **Part time** to indicate the time of service preferred.
+4. (Optional): Select **Full Time** or **Part Time** to indicate the time of service preferred.
 5. (Optional): Select the desired age group by moving the sliders or entering an age group range.
 6. (Optional): Select one or more special needs.
 7. (Optional): To start again selecting your search criteria, click **Reset**. 
