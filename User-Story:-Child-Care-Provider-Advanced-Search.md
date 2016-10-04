@@ -34,16 +34,16 @@
   * Default Value: 7 yrs. - 15 yrs. (Value selected from slider)
 
 * Special Needs
-  * Field label 1: Emotionally Disturbed.
-  * Field Type: Multiselect.
-  * Field label 2: Emotionally Impaired.
-  * Field Type: Multiselect.
-  * Field label 3: Hearing Impaired.
-  * Field Type: Multiselect.
+  * Field label 1: Emotionally Disturbed
+  * Field Type: Multiselect
+  * Field label 2: Emotionally Impaired
+  * Field Type: Multiselect
+  * Field label 3: Hearing Impaired
+  * Field Type: Multiselect
   * Field label 4: Mentally Impaired
-  * Field Type:Multiselect.
-  * Field label 5 – Intellectual Disability.
-  * Field Type: Multiselect.
+  * Field Type:Multiselect
+  * Field label 5 – Intellectual Disability
+  * Field Type: Multiselect
 
 
 ## BUTTONS & LINKS
