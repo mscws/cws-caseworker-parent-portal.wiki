@@ -121,7 +121,7 @@ Search results can be further filtered to customize your view. You can filter re
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
-![View List screen]()
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/view%20list%20border.png]]
 
 ### To view search results by map:
 
