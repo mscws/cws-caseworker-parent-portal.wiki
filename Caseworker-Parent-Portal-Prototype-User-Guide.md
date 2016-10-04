@@ -43,11 +43,11 @@ You can report an issue found within the website or associated documentation at 
 
 ### To report an issue:
 
+[Insert screen when updated]
+
 1. At the bottom of a page, click **Report Issues**. The Report Issues page appears.
 2. Select **Call Us** or **Email Us**.
 3. Click **OK**. A message appears confirming that your request has been received.
-
-![Contact Us screen]()
 
 ## Cancel action
 
@@ -100,6 +100,8 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To find childcare providers using an advanced search:
 
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Advance%20Search.png]]
+
 1. On the Search For Childcare Providers page, enter any optional basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
 2. Click **Advanced Search >**. Additional advanced search fields appear.
 3. (Optional): Select **Yes** or **No** to indicate whether handicapped accessibility is required.
@@ -108,8 +110,6 @@ Search results can be further filtered to customize your view. You can filter re
 6. (Optional): Select one or more special needs.
 7. (Optional): To start again selecting your search criteria, click **Reset**. 
 8. Click **Search**. The List of Providers page appears.
-
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/Advanced%20Search.png]]
 
 ### To view search results by list:
 
