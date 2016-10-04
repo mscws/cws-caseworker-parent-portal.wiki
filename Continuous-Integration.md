@@ -1,9 +1,12 @@
 Continuous integration is a critical supporting tool for agile development. Rapid build and deploy is foundational to sprint velocity and staff efficiency. A high level overview of our continuous integration and deploy process is provided below:
 
-* Jenkins polls GitHut on a regular basis for commits
-* Jenkins retrieves application code (API, UI) and performs automated builds and testing
-* If builds pass test validation Jenkins deploys the new application version to Docker containers
-* Jenkins deploys the matching UI and API builds to the prototype production environment
+* Jenkins polls GitHub (the code repository) on a regular basis for commits
+* Jenkins retrieves application code (API, UI) and performs automated builds and unit testing
+* Post unit test, a code quality and coverage scan is performed
+* The build artifacts are uploaded to the binary repository (Nexus)
+* The binaries are then deployed to a test environment. This includes any database updates if included in the changes
+* Automatic functional tests are performed in the test environment
+* If builds pass test validation Jenkins deploys the new application version to the production environment (AWS)
 
 Jenkins maintains a manifest of build history. Detailed information on the results of builds and tests is maintained in the underlying tools.
 
