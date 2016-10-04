@@ -6,15 +6,12 @@
 
 ## FORM FIELDS
 * Language 
-* * Field label: None
-* - Drop-down: Language
-* - Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
-
+  * Field label: None
+  * Drop-down: Language
+  * Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
 
 ## ACTIONS
-* Action: Translates and Changes the text on webpage to the selected language in the dropdown.
-
-
+* Action: Translates and Changes the text on webpage to the selected language in the drop-down.
 
 ## ACCEPTANCE CRITERIA
 1. Each page must contain multi language options
