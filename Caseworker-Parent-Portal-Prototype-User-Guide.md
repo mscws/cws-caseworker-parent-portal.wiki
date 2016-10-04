@@ -113,7 +113,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To view search results by list:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/view%20list%20border.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20View%20List.png]]
 
 1. On the Search For Childcare Providers page, select **List View** to view a list of childcare providers that meet your search criteria. 
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
