@@ -35,7 +35,7 @@ During this phase we tried to hypothesize few Ux strategies which can delight us
 
 During the Inspiration phase, the team worked through a series of exercises that helped foster understanding of the users and their needs by observing what they do and asking about their hopes and desires for the system. Exercises included:
 
-Designing an Interactive Low Fidelity Prototype (LFP)
+## Designing an Interactive Low Fidelity Prototype (LFP)
 
 A low fidelity interactive prototype  is a next evolution of paper prototype which is created using software ideation platform like Balsamiq. It creates a click through  prototype which mimics the solution with bare minimum efforts. Our objective in this stage was to make the behavior of application so smooth, efficient that a new user needs no handholding to accomplish the tasks this software is expected to help get done.Our Design Goal at this stage was to go deeper in each scenario and derive insights on 
 a. What the user might like to do in any part of the application
