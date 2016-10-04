@@ -109,7 +109,7 @@ Search results can be further filtered to customize your view. You can filter re
 7. (Optional): To start again selecting your search criteria, click **Reset**. 
 8. Click **Search**. The List of Providers page appears.
 
-![Advanced Search screen]()
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/Advanced%20Search.png]]
 
 ### To view search results by list:
 
