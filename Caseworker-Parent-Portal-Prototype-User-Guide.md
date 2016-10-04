@@ -51,7 +51,7 @@ You can report an issue found within the website or associated documentation at 
 
 ## Cancel action
 
-You can easily stop a search or cancel an action at any time. Simply click **Cancel** on any page to return to the previous page.
+You can easily stop a search or cancel an action at any time. Simply click **Cancel** to return to the previous page.
 
 ### To cancel an action:
 
