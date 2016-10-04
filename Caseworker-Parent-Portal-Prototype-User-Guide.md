@@ -31,7 +31,7 @@ You can report an issue found within the website or associated documentation at 
 
 ## Cancel action
 
-You can easily stop a search or cancel an action at any time. Simply click Cancel on any page to return to the previous page.
+You can easily stop a search or cancel an action at any time. Simply click **Cancel** on any page to return to the previous page.
 
 ### To cancel an action:
 
@@ -70,7 +70,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 1. You begin your search on the Search For Childcare Providers page. Enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View** or **Map View** to indicate how to show results.
-3. (Optional): To perform an advanced search for childcare providers, click Advanced Search >. Additional advanced search fields appear. See Find childcare providers using an advanced search.
+3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. (Optional): To start again selecting your search criteria, click **Reset**. 
 5. Click **Search**.
   * If you selected **List View**, the List of Providers page appears.
