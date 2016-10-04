@@ -43,7 +43,7 @@ You can report an issue found within the website or associated documentation at 
 
 ### To report an issue:
 
-[Insert screen when updated]
+[Insert screen when available]
 
 1. At the bottom of a page, click **Report Issues**. The Report Issues page appears.
 2. Select **Call Us** or **Email Us**.
@@ -125,12 +125,12 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To view search results by map:
 
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_view%20map%20border.png]]
+
 1. On the Search For Childcare Providers page, select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
-
-![View Map screen]()
 
 ## Send an email to a childcare provider
 
