@@ -10,6 +10,8 @@
   * Drop-down: Language
   * Drop-down options:  List of all the Languages (English, Spanish, German, Vietnamese, etc.) 
 
+https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/MDHS%20Border.png
+
 ## ACTIONS
   * Action: Translates and Changes the text on webpage to the selected language in the drop-down.
 
