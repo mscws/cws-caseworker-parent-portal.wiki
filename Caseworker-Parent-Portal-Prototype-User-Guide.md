@@ -119,7 +119,7 @@ Search results can be further filtered to customize your view. You can filter re
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by provider type, star rating, and license status.
 3. (Optional): Click **More Details** to view additional details for a selected provider, including a description of services provided and customer testimonials.
 4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with a childcare provider.
-5. (Optional): Click the [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/email%20icon.png]]   **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
+5. (Optional): Click the **envelope icon** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
 
