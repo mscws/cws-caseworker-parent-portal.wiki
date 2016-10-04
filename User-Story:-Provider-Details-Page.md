@@ -44,22 +44,26 @@
   * Field label: Email
   * Field Type: Text field.
   * Field Options: None.
-  * Default Value: As Fetched from backend.
+  * Default Value: As Fetched from backend
+
 * Working Hours
   * Field label: Working Hours
   * Field Type: Text field.
   * Field Options: None.
-  * Default Value: As Fetched from backend.
+  * Default Value: As Fetched from backend
+
 * Provider Capacity
   * Field label: Provider Capacity
   * Field Type: Text field.
   * Field Options: None.
-  * Default Value: As Fetched from backend.
+  * Default Value: As Fetched from backend
+
 * Description
   * Field label: Description
   * Field Type: Text Area.
   * Field Options: None.
-  * Default Value: As Fetched from backend.
+  * Default Value: As Fetched from backend
+
 * Customer’s Testimonials
   * Field label: Customer’s Testimonials
   * Field Type: Text Area.
@@ -71,6 +75,7 @@
 * Book Appointment-Button
   * Label: Book Appointment
   * Action: Allows the user to Book Appointment with the provider.
+
 * Back-Button
   * Label: Back
   * Action: Navigates the User back to Provider List Screen.
