@@ -24,8 +24,11 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 **Stage 5: Run automated Tests (Selenium)**
 ![Stage 5: Run automated Tests (Selenium)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Selenium_Test.png)
 
-**Stage 6: Deployment to Production (Amazon Web Services - EC2)**
-![Stage 6: Deployment to Production (Amazon Web Services - EC2)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/prod_deploy.png)
+**Stage 6a: Deployment to Production (Amazon Web Services - EC2)**
+![Stage 6a: Deployment to Production (Amazon Web Services - EC2)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/prod_deploy.png)
+
+**Step 6b: Production Instance**
+![Step 6b: Production Instance](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Production_Instance.PNG)
 
 * Jenkins polls GitHub (the code repository) on a regular basis for commits
 * Jenkins retrieves application code (API, UI) and performs automated builds and unit testing
