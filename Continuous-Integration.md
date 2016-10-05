@@ -3,6 +3,7 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 **Stage 1: Build, Unit Test and Code Coverage**
 ![Stage 1: Build, Unit Test and Code Coverage](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Build_UT_Coverage.png)
 
+
 **Stage 3a: Upload to Nexus Repository**
 ![Stage 3a: Upload to Nexus Repository](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Nexus_Upload.PNG)
 
