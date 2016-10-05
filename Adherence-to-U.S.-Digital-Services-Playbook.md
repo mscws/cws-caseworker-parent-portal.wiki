@@ -65,13 +65,13 @@ At each stage of usability testing, which gaps were identified in addressing use
 **Checklist** |**What we did**
 :------------- |:-------------
 A product owner has been identified | Christopher Cox was identified as the product owner
-All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Chris was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype. *(2a)*
+All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Chris was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
 The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Chris has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
 **Key Questions** |**Answers**
 Who is the product owner?	| Christopher Cox
 What does it take for the product owner to add or remove a feature from the service? | Christopher prioritized work through product backlog grooming and sprint planning. 
 
-## Play 7: Bring in experienced teams *(2b)*
+## Play 7: Bring in experienced teams
 **Checklist** |**What we did**
 :------------- |:-------------
 Member(s) of the team have experience building popular, high-traffic digital services | Most of our team members have been implementing high-traffic and mission-critical digital services
@@ -83,17 +83,17 @@ Member(s) of the team have experience securing digital services | Our team membe
 ## Play 8: Choose a modern technology stack
 **Checklist** |**What we did**
 :------------- |:-------------
-Choose software frameworks that are commonly used by private-sector companies creating similar services | We selected modern open source frameworks and tools (Angular.js, Bootstrap, Java, Jersey, Jackson, Hibernate ORM, PostreSQL).  *(2i)* 
-Whenever possible, ensure that software can be deployed on a variety of commodity hardware types| Our prototype is deployed in Linux/Docker - it will deploy the same on a variety of hardware platforms. The UI was developed and tested to work on multipe devices using a responsive design. *(2h)* 
+Choose software frameworks that are commonly used by private-sector companies creating similar services | We selected modern open source frameworks and tools (Angular.js, Bootstrap, Java, Jersey, Jackson, Hibernate ORM, PostreSQL). 
+Whenever possible, ensure that software can be deployed on a variety of commodity hardware types| Our prototype is deployed in Linux/Docker - it will deploy the same on a variety of hardware platforms. The UI was developed and tested to work on multipe devices using a responsive design.
 Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects | We developed clear and understandable setup and deployment instructions. The deployment process is simplified using Docker Composer.
-Consider open source software solutions at every layer of the stack | Our entire application stack is open source. *(2i)* 
+Consider open source software solutions at every layer of the stack | Our entire application stack is open source. 
 **Key Questions** |**Answers**
 What is your development stack and why did you choose it? | Our stack is: Bootstrap, Javascript, Angular, jQuery, SASS, Font-awesome, JAWT, Guava, Gulp, WAVE, NGINX, Java, Dropwizard, Jetty, Jersey, Jackson, Hibernate ORM, Gradle, Flyway, PostgreSQL, GitHub, Jenkins, Docker, Protractor, Jasmine, Junit 4, and Mockito.
 Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications. 
 How long does it take for a new team member to start developing? | Less than an hour.
 
 ## Play 9: Deploy in a flexible hosting environment
-We deployed to Amazon Web Services (AWS), which supports all of these aspects.  *(2j)*
+We deployed to Amazon Web Services (AWS), which supports all of these aspects.
 
 **Checklist** |**What we did**
 :------------- |:-------------
