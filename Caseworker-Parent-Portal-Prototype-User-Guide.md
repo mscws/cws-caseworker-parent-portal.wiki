@@ -43,11 +43,8 @@ You can report an issue found within the website or associated documentation at 
 
 ### To report an issue:
 
-[Insert screen when available]
-
 1. At the bottom of a page, click **Report Issues**. The Report Issues page appears.
-2. Select **Call Us** or **Email Us**.
-3. Click **OK**. A message appears confirming that your request has been received.
+2. Select **Call us** or **Email us**. We're happy to respond quickly to your need.
 
 ## Cancel action
 
