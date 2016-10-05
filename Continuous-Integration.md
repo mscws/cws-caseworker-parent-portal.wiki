@@ -21,8 +21,11 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 **Stage 4b: QA Instance**
 ![Stage 4b: QA Instance](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/QA_Instance.PNG)
 
-**Stage 5: Run automated Tests (Selenium)**
-![Stage 5: Run automated Tests (Selenium)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Selenium_Test.png)
+**Stage 5a: Run automated Tests (Selenium)**
+![Stage 5a: Run automated Tests (Selenium)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Selenium_Test.png)
+
+**Stage 5b: Selenium Results**
+![Stage 5b: Selenium Results](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/selenium-result.PNG)
 
 **Stage 6a: Deployment to Production (Amazon Web Services - EC2)**
 ![Stage 6a: Deployment to Production (Amazon Web Services - EC2)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/prod_deploy.png)
