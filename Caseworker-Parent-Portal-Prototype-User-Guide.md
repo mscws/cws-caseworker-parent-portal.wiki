@@ -43,6 +43,8 @@ You can report an issue found within the website or associated documentation at 
 
 ### To report an issue:
 
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Report%20Issues.png]]
+
 1. At the bottom left of a page, click **Report Issues**. The Report Issues page appears.
 2. Select **Call us** or **Email us**. We're happy to respond quickly to your need.
 
