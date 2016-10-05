@@ -160,7 +160,7 @@ If youâ€™d like to follow up with a potential childcare provider in person, itâ€
 
 ### To book an appointment with a childcare provider:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Book%20apmt%20border.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Book%20Appointment.png]]
 
 1. On the Search For Childcare Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View**.
