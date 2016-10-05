@@ -3,6 +3,11 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 **Stage 1: Build, Unit Test and Code Coverage**
 ![Stage 1: Build, Unit Test and Code Coverage](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Build_UT_Coverage.png)
 
+**Step 2a: Run code analysis (SonarQube)**
+![Step 2a: Run code analysis (SonarQube)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Step-sonar.PNG)
+
+**Step 2b: SonarQube Report**
+![Step 2b: SonarQube Report](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/SonarQube.PNG)
 
 **Stage 3a: Upload to Nexus Repository**
 ![Stage 3a: Upload to Nexus Repository](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Nexus_Upload.PNG)
@@ -10,8 +15,11 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 **Stage 3b: View of Nexus Repository**
 ![Stage 3b: View of Nexus Repository](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Nexus_Repo.png)
 
-**Stage 4: Deploy to QA Environment**
-![Stage 4: Deploy to QA Environment](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/QA_Deploy.PNG)
+**Stage 4a: Deploy to QA Environment**
+![Stage 4a: Deploy to QA Environment](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/QA_Deploy.PNG)
+
+**Stage 4b: QA Instance**
+![Stage 4b: QA Instance](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/QA_Instance.PNG)
 
 **Stage 5: Run automated Tests (Selenium)**
 ![Stage 5: Run automated Tests (Selenium)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Selenium_Test.png)
