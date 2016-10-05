@@ -25,7 +25,7 @@ This website will enable you to quickly and easily locate childcare providers ba
 
 ## Access the website
 
-To access the Childcare Provider Search website, go to . You can use this website from any device, including a desktop computer, tablet, or smartphone.
+To access the Childcare Provider Search website, go to http://52.24.122.11:8080/mscws-portal-api/resources/index.html#/. You can use this website from any device, including a desktop computer, tablet, or smartphone.
 
 ## Select language
 
