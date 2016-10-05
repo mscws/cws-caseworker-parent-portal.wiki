@@ -80,7 +80,7 @@ You can also view your search results using two methods:
 * List view
 * Map view
 
-Viewing a **list** of childcare providers displays the provider name, provider type, phone number, city, county, zip code, capacity, license type, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with a provider or send an email to a provider.
+Viewing a **list** of childcare providers displays the provider name, provider type, phone number, city, county, zip code, capacity, license type, and quality star rating, along with access to additional details to help you make a more informed decision. You can also send an email to or request an appointment with a provider.
 
 Viewing a **map** view of childcare providers displays the geographic location of providers on a map in relation to your location.
 
