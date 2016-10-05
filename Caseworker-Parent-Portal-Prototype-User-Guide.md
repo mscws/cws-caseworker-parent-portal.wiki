@@ -21,7 +21,7 @@ This User Guide includes the following topics:
 
 Welcome to the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. As a caseworker or parent, choosing the best childcare provider is essential to the growth and well-being of any child in your care. It’s imperative that you have tools that enable you to quickly and easily locate quality childcare providers in your vicinity and throughout the state. You may have special needs or preferences that you’d like a provider to accommodate. 
 
-This website will enable you to quickly and easily locate childcare providers based on criteria you enter, and view your results based on what’s most important to you. You can also communicate with specific providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as you desire.
+This website will enable you to quickly and easily locate childcare providers based on criteria you enter, and you can view results based on what’s most important to you. You can also communicate with specific providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as you desire.
 
 ## Access the website
 
@@ -80,7 +80,7 @@ You can also view your search results using two methods:
 * List view
 * Map view
 
-Viewing a **list** of childcare providers displays the provider name, provider type, phone number, city, county, zip code, capacity, license type, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with a provider.
+Viewing a **list** of childcare providers displays the provider name, provider type, phone number, city, county, zip code, capacity, license type, and quality star rating, along with access to additional details to help you make a more informed decision. You can also request an appointment with a provider or send an email to a provider.
 
 Viewing a **map** view of childcare providers displays the geographic location of providers on a map in relation to your location.
 
@@ -102,7 +102,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Advance%20Search.png]]
 
-1. On the Search For Childcare Providers page, enter any optional basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
+1. On the Search For Childcare Providers page, enter any basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
 2. Click **Advanced Search >**. Additional advanced search fields appear.
 3. (Optional): Select **Yes** or **No** to indicate whether handicapped accessibility is required.
 4. (Optional): Select **Full Time** or **Part Time** to indicate the time of service preferred.
@@ -110,7 +110,9 @@ Search results can be further filtered to customize your view. You can filter re
 6. (Optional): Select one or more special needs.
 7. Select **List View** or **Map View** to indicate how to show results.
 8. (Optional): To start again selecting your search criteria, click **Reset**. 
-9. Click **Search**. The List of Providers page appears.
+9. Click **Search**. 
+  * If you selected **List View**, a list of providers appears.
+  * If you selected **Map View**, a map of providers appears.
 
 ### To view search results by list:
 
