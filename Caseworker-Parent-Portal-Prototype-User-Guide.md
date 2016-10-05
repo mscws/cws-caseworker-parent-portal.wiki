@@ -127,7 +127,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To view search results by map:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_view%20map%20border.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Map%20View.png]]
 
 1. On the Search For Childcare Providers page, select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. 
 2. (Optional): Position your cursor over a provider location to display the provider name.
