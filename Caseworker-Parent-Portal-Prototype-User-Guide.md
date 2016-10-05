@@ -127,7 +127,8 @@ Search results can be further filtered to customize your view. You can filter re
 
 [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_view%20map%20border.png]]
 
-1. On the Search For Childcare Providers page, select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. Notice your location is also displayed.
+1. On the Search For Childcare Providers page, select **Map View** to view a map showing the geographic location of childcare providers that meet your search criteria. 
+2. (Optional): Position your cursor over the indicator to display the provider name at this location.
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by Provider Type, Quality Rating, and License Type.
 3. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
 4. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
