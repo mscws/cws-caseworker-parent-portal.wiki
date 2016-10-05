@@ -1,5 +1,17 @@
 Continuous integration is a critical supporting tool for agile development. Rapid build and deploy is foundational to sprint velocity and staff efficiency. A high level overview of our continuous integration and deploy process is provided below:
 
+![Stage 1: Build, Unit Test and Code Coverage](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Build_UT_Coverage.png)
+
+![Stage 3a: Upload to Nexus Repository](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Nexus_Upload.PNG)
+
+![Stage 3b: View of Nexus Repository](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Nexus_Repo.png)
+
+![Stage 4: Deploy to QA Environment](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/QA_Deploy.PNG)
+
+![Stage 5: Run automated Tests (Selenium)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Selenium_Test.png)
+
+![Stage 6: Deployment to Production (Amazon Web Services - EC2)](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/prod_deploy.png)
+
 * Jenkins polls GitHub (the code repository) on a regular basis for commits
 * Jenkins retrieves application code (API, UI) and performs automated builds and unit testing
 * Post unit test, a code quality and coverage scan is performed
