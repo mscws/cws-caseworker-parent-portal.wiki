@@ -120,7 +120,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 1. On the Search For Childcare Providers page, select **List View** to view a list of childcare providers that meet your search criteria. 
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by Provider Type, Quality Rating, and License Type.
-3. (Optional): Click **More Details** to view additional details for a selected provider, including working hours, contact person, email, a description of services provided, and customer testimonials.
+3. (Optional): Click **More Details** to view additional details for a selected provider, including working hours, contact person, email, address, provider capacity, and a description of services provided.
 4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with a childcare provider.
 5. (Optional): Click [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]]  **(email icon)** to compose and send an email message to a selected childcare provider. See Send an email to a childcare provider.
 6. (Optional): Click **Learn about Star Ratings** to learn more about how childcare providers are rated using Mississippi’s tiered quality rating and improvement system.
@@ -148,7 +148,7 @@ It’s easy to send an email from this website to a childcare provider to commun
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. Click **Search**. 
 5. Click [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]] **(email icon)** to compose and send an email message to a selected childcare provider. The Compose Message page appears.
-6. Type From and To whom this message is being sent, the Subject, and Message in the boxes provided.
+6. Type From and To whom this message is being sent, Subject, and Message in the boxes provided.
 7. (Optional): Click **Save as Draft** to save your message without sending it. You can return to the message later to update and/or send it.
 8. (Optional): Click **Cancel** to cancel this message.
 9. Click **Send** to send your message to the childcare provider. A message appears confirming that your email has been sent successfully.
@@ -167,13 +167,13 @@ If you’d like to follow up with a potential childcare provider in person, it�
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. Click **Search**. 
 5. Click **Book Appointment** to request an appointment with a selected childcare provider. The Book an Appointment page appears.
-6. Type your First Name, Last Name, Address (including City, County, State, and Zip Code), Email ID, and Telephone Number in the boxes provided.
+6. Type your First Name, Last Name, Address, Email ID, and Telephone Number in the boxes provided.
 7. Select or type a Date when you would like to book an appointment (Choose Date).
 8. Select the Number of Children for which childcare is needed.
 9. (Optional): To clear and reset previously entered information, click **Reset**. 
 10. (Optional): To cancel booking an appointment, click **Cancel**.
 11. Click **Request Appointment**. A message appears confirming that your request for an appointment has been received and someone will be in touch with you shortly.
-12. Click **OK**. You are returned to the List of Providers page.
+12. Click **OK**. You are returned to the list of providers.
 
 ## Conclusion
 
