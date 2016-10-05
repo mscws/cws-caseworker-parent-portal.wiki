@@ -1,133 +1,145 @@
-## Deploying the Caseworker Parent Portal Application
+## Deploying the Parent Portal Application
 
-Mississippi Code Challenge
-Environment Setup Guideline Document 
+The Parent Portal Application consists of 3 mandatory components and an optional 4th component. The application requires
 
-Version <0.1> Status: Review
-03 October 2016
+1. At least one instance of The CWS Parent Portal UI
+1. At least one instance of the CWS Parent Portal API
+1. A PostgreSQL database, version 9.4
 
+A deployer may optionally choose to integrate a hardware or software load balancer to balance traffic between multiple
+instances of the API and UI components and provide HTTP Transport Layer Security (TLS).
+
+This guide documents the process to run the mandatory components as a series of [Docker][docker] containers based on
+images published to the Parent Portal Container Registry.
+
+### Prerequisites
+
+1. [Docker Compose][dockercompose]
+1. [AWS Command Line Interface][awscli]
+
+### Deployment Procedures
+
+Because Docker is a Linux-centric tool, instructions provided assume a Bash-compatible shell environment. The '%'
+character represents a shell prompt in the provided instructions.
+
+#### Create Deployment Directory
+
+Make a new, empty directory for files related to the deployment and change to the directory:
+
+	% mkdir -p ~/docker-compose/taborda-parent-portal && cd ~/docker-compose/taborda-parent-portal
+	
+#### Authenticate Docker to Parent Portal Container Registry
+
+Use the aws ecr get-login command to authenticate Docker to the Parent Portal Container Registry:
 
 	
 
+Please use the exact credentials specified above. These correspond to a read-only user created specifically for
+deployment.
+
+Note: this process creates an authentication token that expires after 12 hours. Please execute these procedures again
+if you experience authentication failures when pulling images with Docker Compose.
+
+#### Create Docker Compose File
+
+Docker Compose, a tool for defining and running multi-container Docker applications provides a simple mechanism for
+defining and running multi-container applications.
+
+Use your favorite editor to create a file called docker-compose.yml with the following content.
 
 
 
+This configuration instantiates
 
+* A database container, called db, based on the office PostgreSQL 9.4 Docker container
+* An API container, called api, based on the latest version of the Parent Portal API container
+* A UI container, called ui,  based on the latest version of the Parent Portal UI container
 
+This configuration links the db and api containers, supplies database credentials to the db and api containers, and
+configures the ui container environment and web server.
 
- 
-Unisys Confidential
-This document is confidential and proprietary to Unisys Corporation.  It is not to be used, reproduced, or disclosed outside Unisys without the written consent of Unisys Corporation.  The information in this document is furnished for use by Unisys support personnel in servicing customer’s equipment, or by a customer under a license agreement with Unisys.
+Lastly, this configuration binds the UI container web server to port 8080 and the API container web server to port 8081.
 
+#### Create UI Environment File
 
+The UI component requires configuration of the env.js file prior to deployment. Create a folder called ui, then use your favorite editor to create the ui/env.js file with the content below.
 
+```Javascript
+(function (window) {
+    window.__env = window.__env || {};
+    window.__env.baseurl = "http://dockerhost:8081/";
+}(window));
+```
 
+Note that the path to this file is ui/env.js, relative to the deployment directory.
 
-	
+Also note that the UI is a Javascript application, contacting the API from a web browser at the host and port specified
+in the ui/env.js file. The ```baseurl``` variable must be accessible to web browsers running the application. Insert
+your own URL as the value of the ```baseurl``` variable.
 
+#### Create the NGINX Configuration File
 
+The UI component packages the open source [NGINX][nginx] web server. Use your favorite text editor to create the
+ui/nginx.conf file with the content below.
 
+```Nginx
+user nginx;
+daemon off;
+worker_processes auto;
+error_log /var/log/cws-parent-portal-ui/error.log;
+pid /var/run/cws-parent-portal-ui.pid;
 
+events {
+  worker_connections 1024;
+}
 
+http {
+  log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+    '$status $body_bytes_sent "$http_referer" '
+    '"$http_user_agent" "$http_x_forwarded_for"';
 
+  access_log  /var/log/cws-parent-portal-ui/access.log  main;
 
+  sendfile            on;
+  tcp_nopush          on;
+  tcp_nodelay         on;
+  keepalive_timeout   65;
+  types_hash_max_size 2048;
 
+  include             /etc/nginx/mime.types;
+  default_type        application/octet-stream;
 
+  server {
+    listen       8080 default_server;
+    server_name  _;
+    root         /usr/local/share/cws-parent-portal-ui;
 
+    location / {
+    }
+  }
+}
+```
 
+Note that the path to this file is ui/nginx.conf, relative to the deployment directory.
 
+#### Run Application
 
+Start the Database container.
 
+    % docker-compose start db
 
- 
-Contents
-1	Introduction	5
-2	Prerequisites before Starting installation: -	5
-3	Step 1-Java Setup	5
-4	Step 2-Install JBoss:	5
-4.1	Disabling RestEasy submodule in JBoss Eap 6.4.0: -	6
-5	Step 3-Creating and Starting MongoDB schema.	6
-6	Step 4 -Pre-Requisite for working with mercurial Using Workbench	8
-7	Step 5- Final Deployment	15
+Stop the Database container.
 
- 
-1	Introduction
-This document describes the prerequisites and installation of Unisys DevOps WorkBench 1.0 to a target environment. The target environment taken here is a Windows 2008 R2 server. This document caters to the installation of prerequisites and the Workbench 1.0 application only.
+    % docker-compose stop db
 
-2	Prerequisites before Starting installation: -
-There are few prerequisites for installing the DevOps Workbench. Following list of software’s are installed.
-a.	Java 8 
-b.	MYSQL Server (download here)
-c.	Apache Tomcat 8.0 (download here).
+Use the docker-compose up command to run the system.
 
+    % docker-compose up
 
-3	Step 1-Java Setup
-      Set the Java path from Java Path Setup
-      Set the following environment variables:
+Upon completion, the application will be running on port 8080 of the Docker host. Proceed to the user interface to
+register a new user and begin using the application. (baseurl:8080)
 
-JAVA_HOME= C:\Program Files\Java\jdk1.8.0_60
-
-Path=%JAVA_HOME%\bin;
-
-
-4	Step 3-Setting up MYSQL Schema.
-Application database scripts can be find at \WEB_INF\classes\sql folder in the War File. 
-a.	Create CWS Database.
-Run the following command to create the database in the MYSQL Command Line to create the database
-Command:
-	create database CWS.
- 
-
-
-b.	Create user and grant privilege
-Run the following command to create the ‘CWS user . 
-	CREATE USER 'cws'@'localhost' IDENTIFIED BY 'cws';
- 
-Run the following command to grant ‘CWS’ user all privileges to CWS database.
-	GRANT ALL PRIVILEGES ON cws . * TO 'cws'@'localhost';
- 
-c.	Creating Schema.
-Go command prompt run the below command
-	mysql -u {username} -p {databasename} < create-schema.sql
- 
-d.	Creating metadata.
-     Go command prompt run the below command
-	mysql -u {username} -p {databasename} < metadata.sql
-5	Step 2-Install Apache Tomcat:
-Step-1: Double Click apache-tomcat-8.0.37.exe to install apache tomcat.
- 
-
-Click Next.
-  
-Click “I Agree”.
-
-
- 
-Leave the configuration as it and click on “Next”.
-
- 
-Leave default the ports configuration as is, provide admin username and password and click “Next”.
-
-
- 
-Configure the JDK or JRE Path and Click On “Next”.
-
- 
-
-Configure the Destination Folder and Click on “Install”.
- 
-
-After Installation you should be able to see the “Apache Tomcat 8.0 tomcat8” service as below. If not started “Start” it.
-
- 
- 
-
-
- 
-
-6	Step 5- Final Deployment
-Copy the “mscws-portal.war” to <TOMCAT_DIR>\webapps\. 
-Restart the server. 
-Ping the below URL : http://192.62.156.35:8080/mscws-portal/resources/index.html#/
-
-	
+[docker]: https://www.docker.com
+[dockercompose]: https://docs.docker.com/compose/
+[awscli]: https://aws.amazon.com/cli/
+[nginx]: https://nginx.org/en/
