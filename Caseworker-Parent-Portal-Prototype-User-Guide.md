@@ -141,7 +141,7 @@ It’s easy to send an email from this website to a childcare provider to commun
 
 ### To send an email to a childcare provider:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Compose%20Message.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Compose%20Message.png]]
 
 1. On the Search For Childcare Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View**.
