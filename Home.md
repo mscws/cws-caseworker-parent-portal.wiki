@@ -8,7 +8,7 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [Continuous Integration](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Continuous-Integration)
 
-## [Deployment Documents](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Deployment-Documentation)
+## [Deployment Documentation](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Deployment-Documentation)
 
 ## [Adherance to U.S. Digital Services Playbook](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Adherence-to-U.S.-Digital-Services-Playbook)
 
