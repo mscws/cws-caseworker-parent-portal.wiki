@@ -87,7 +87,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To find childcare providers using a basic search:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Basic%20Search.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Basic%20Search.png]]
 
 1. You begin your search on the Search For Childcare Providers page. Enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View** or **Map View** to indicate how to show results.
