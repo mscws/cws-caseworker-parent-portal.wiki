@@ -167,7 +167,7 @@ If youâ€™d like to follow up with a potential childcare provider in person, itâ€
 3. (Optional): To perform an advanced search for childcare providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
 4. Click **Search**. 
 5. Click **Book Appointment** to request an appointment with a selected childcare provider. The Book an Appointment page appears.
-6. Type your First Name, Last Name, Address (County, City, Zip Code), Email ID, and Telephone Number in the boxes provided.
+6. Type your First Name, Last Name, Address (including County, City, Zip Code), Email ID, and Telephone Number in the boxes provided.
 7. Select or type a Date when you would like to book an appointment (Choose Date).
 8. Select the Number of Children for which childcare is needed.
 9. (Optional): To clear and reset previously entered information, click **Reset**. 
