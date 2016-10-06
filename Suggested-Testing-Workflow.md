@@ -6,7 +6,7 @@
     
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-01 and TC-02
 
-1. Work-flow 2: Child Care Provider Basic Search 
+**1. Work-flow 2: Child Care Provider Basic Search**
   * Brief Description:
     * As a caseworker or parent, I would like to perform a basic search for child care providers so that I can choose the best provider for a child.
   * Basic Flow:
