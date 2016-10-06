@@ -54,7 +54,7 @@
 
   The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-10
 
-* Work-flow 7: Provider Details Page 
+1. Work-flow 7: Provider Details Page 
   * Brief Description:
     * As a caseworker or parent, I would like to see more details about the provider so that I can make an informed decision..
   * Basic Flow:
