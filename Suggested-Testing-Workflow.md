@@ -9,8 +9,8 @@
   * Brief Description:
     * As a caseworker or parent, I would like to perform a basic search for child care providers so that I can choose the best provider for a child.
   * Basic Flow:
-      * On entering search parameter and clicking on search button user navigates to List of provider page
-      * User can refine the search by using different filter criteria Country, city, provider and quality star rating
+        * On entering search parameter and clicking on search button user navigates to List of provider page
+        * User can refine the search by using different filter criteria Country, city, provider and quality star rating
 
   The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-03 and TC-04
 
