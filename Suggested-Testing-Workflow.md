@@ -1,5 +1,5 @@
 # Testing Work-Flow
-1. **Work-flow 1: To access the app through mobile (phone/tab) browser**
+**1. Work-flow 1: To access the app through mobile (phone/tab) browser**
   * Brief Description:
     * As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
   * Basic Flow:
