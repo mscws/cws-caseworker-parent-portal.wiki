@@ -53,7 +53,7 @@ A low fidelity interactive prototype  is a next evolution of paper prototype whi
 a. What the user might like to do in any part of the application
 b. Building affordances which are easily discoverable and usable in those contexts.
 
-## What did we learn from Low Fidelity prototyping from Users: 
+## What did we learn from Low Fidelity prototyping from Users?
 
 A lot. In fact almost 80% of design decisions were made building/rebuilding, repositioning controls on various interfaces. The low fidelity went through a big range of iteration from version 0.1 to 1.5. That's the time we were totally confident about the workflows, the interaction elements, the information hierarchy, the implicit requirements of the end users.
 
