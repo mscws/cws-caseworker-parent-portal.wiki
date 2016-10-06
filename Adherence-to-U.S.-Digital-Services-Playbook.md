@@ -105,7 +105,7 @@ We only pay for resources we use | Our environment costs are based on per hour m
 Static assets are served through a content delivery network | We did not configure a content delivery network (CDN) for the prototype due to the low user load. Amazon AWS provides for the deployment of a CDN through its numerous edge network points.
 Application is hosted on commodity hardware| AWS utilizes an underlying commodity hardware based infrastructure. 
 **Key Questions** |**Answers**
-Where is your service hosted? | The prototype is hosted in Amazon Web Services (AWS) US-EST-2 (Oregon) data center.
+Where is your service hosted? | The prototype is hosted in Amazon Web Services (AWS) US-WEST-2C (Oregon) data center.
 What hardware does your service use to run? | As an IaaS consumers are abstracted from the underlying hardware. AWS utilizes engineered infrastructure based on commodity servers.
 What is the demand or usage pattern for your service? | TBD in future sprint(s)
 What happens to your service when it experiences a surge in traffic or load? | In an actual production environment, we would configure auto-scaling to add server during a surge and remove them as workload is reduced.
