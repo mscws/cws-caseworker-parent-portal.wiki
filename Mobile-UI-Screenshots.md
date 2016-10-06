@@ -1,4 +1,6 @@
-We used responsive design for the application. This ensures that layout renders itself to the pattern of the device on which it is used. We considered three broad device types Web, Tablet and mobiles. Here are the screenshots for the mobile version.
+## Mobile User Interface (UI) Screen Shots
+
+We used responsive design principles to design and develop this application. This ensures that the layout renders itself to the pattern of the device on which it is used. We considered three broad device types including web, tablet and mobile devices. Here are examples of screen shots for the mobile version.
 
 The basic search Page : 
 ***
