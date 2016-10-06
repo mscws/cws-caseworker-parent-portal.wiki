@@ -2,6 +2,6 @@
 
 * NOTE: Some artifacts were checked in later due to infrastructure being built in parallel with the human-centered design process.
 
-* NOTE: There maybe firewall constraints with internal environment connecting to AWS.
+* NOTE: There maybe firewall constraints with client's internal environment connecting to AWS.
 
 * ASSUMPTION: The prototype was deployed in public cloud AWS and it was assumed that the client network has access to AWS.
