@@ -1,1 +1,1 @@
-To be filled out.
+We used responsive design for the application. This ensures that layout renders itself to the pattern of the device on which it is used. We considered three broad device types Web, Tablet and mobiles. Here are the screenshots for the mobile version
