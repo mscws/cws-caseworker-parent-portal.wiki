@@ -3,7 +3,7 @@ We used responsive design for the application. This ensures that layout renders 
 The basic search Page : 
 ***
 
-![Basic search page](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/MobileBasicSearch.PNG)
+![Basic search page](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Basic%20Search%20Mobile.png)
 
 The search results Page (List view) 
 
