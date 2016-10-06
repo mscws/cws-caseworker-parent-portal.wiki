@@ -12,7 +12,7 @@
       * On entering search parameter and clicking on search button user navigates to List of provider page
       * User can refine the search by using different filter criteria Country, city, provider and quality star rating
 
-  * The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-03 and TC-04
+  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-03 and TC-04
 
 1. Work-flow 3: Child Care Provider Advanced Search 
   * Brief Description:
