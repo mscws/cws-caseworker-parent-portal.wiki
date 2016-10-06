@@ -3,6 +3,7 @@
   * Brief Description:
     * As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
   * Basic Flow:
+    * User can access the application by providing the application URL in device browser.
     
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-01 and TC-02
 
