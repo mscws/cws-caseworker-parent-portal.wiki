@@ -91,7 +91,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-15
 
-Note: Mobile testing will be focused basically for screen UI as provided in the High fidelity prototype design (HFPD)
+**Note:** Mobile testing will be focused basically for screen UI as provided in the High fidelity prototype design (HFPD).
 
 
 
