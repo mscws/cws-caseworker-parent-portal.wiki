@@ -99,7 +99,7 @@ Search results can be further filtered to customize your view. You can filter re
 
 ### To find childcare providers using an advanced search:
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Advanced%20Search.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-06_Advanced%20Search.png]]
 
 1. On the Search For Childcare Providers page, enter any basic search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name. See Find childcare providers using a basic search.
 2. Click **Advanced Search >**. Additional advanced search fields appear.
