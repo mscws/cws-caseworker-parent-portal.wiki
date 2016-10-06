@@ -18,4 +18,4 @@ The search results page  ( Map View)
 The Advanced search view 
 
 ***
-https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Advanced%20Search.PNG
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Advanced%20Search.PNG)
