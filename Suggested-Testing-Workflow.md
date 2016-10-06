@@ -1,8 +1,8 @@
 # Testing Work-Flow
 1. Work-flow 1: To access the app through mobile (phone/tab) browser
-  * Brief Description:
+  Brief Description:
     As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
-  1. Basic Flow:
+  Basic Flow:
     * The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference    TC-01 and TC-02
 
 1. Work-flow 2: Child Care Provider Basic Search 
