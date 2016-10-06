@@ -14,10 +14,11 @@ The search results Page (List view)
 The search results page  ( Map View)
 
 ***
-
 ![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Map%20View.png)
 
 The Advanced search view 
 
 ***
-![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Advanced%20Search.PNG)
+
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Advanced%20Search%20Mobile.png
+)
