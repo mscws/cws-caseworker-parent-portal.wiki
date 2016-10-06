@@ -22,3 +22,9 @@ The advanced search page
 
 ![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Advanced%20Search%20Mobile.png
 )
+
+The More Details page
+
+***
+
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_More%20Details%20Mobile.png)
