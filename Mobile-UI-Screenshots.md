@@ -14,7 +14,8 @@ The search results Page (List view)
 The search results page  ( Map View)
 
 ***
-![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Provider%20Results%20Map%20View.PNG)
+
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Map%20View.png)
 
 The Advanced search view 
 
