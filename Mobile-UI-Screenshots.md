@@ -43,4 +43,9 @@ The Compose Message page:
 ![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Compose%20Email2.png
 )
 
+The Report Issues page:
 
+***
+
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06%20Report%20Issues%20Mobile2.png
+)
