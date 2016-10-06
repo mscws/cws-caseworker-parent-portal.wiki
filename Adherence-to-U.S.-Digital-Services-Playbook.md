@@ -147,4 +147,4 @@ Ensure that data from the service is explicitly in the public domain, and that r
 Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public | The State owns all software developed by Unisys as part of this prototype.
 When appropriate, publish source code of projects or components online | The source code and artifacts are provided in GitHub.
 **Key Questions** |**Answers**
-How are you collecting user feedback for bugs and issues? | We included a feedback link/page in mockups. To be implemented in future sprint(s)
+How are you collecting user feedback for bugs and issues? | We provided a "Report Bugs or Issues" link in the prototype with the contact person's mobile # and email capability for any issues with the prototype or the documentation. To be implemented in future sprint(s)
