@@ -83,12 +83,28 @@ Member(s) of the team have experience securing digital services | Our team membe
 ## Play 8: Choose a modern technology stack
 **Checklist** |**What we did**
 :------------- |:-------------
-Choose software frameworks that are commonly used by private-sector companies creating similar services | We selected modern open source frameworks and tools (Angular.js, Bootstrap, Java, Jersey, Jackson, Hibernate ORM, PostreSQL). 
-Whenever possible, ensure that software can be deployed on a variety of commodity hardware types| Our prototype is deployed in Linux/Docker - it will deploy the same on a variety of hardware platforms. The UI was developed and tested to work on multipe devices using a responsive design.
-Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects | We developed clear and understandable setup and deployment instructions. The deployment process is simplified using Docker Composer.
+Choose software frameworks that are commonly used by private-sector companies creating similar services | We selected modern open source frameworks and tools (Angular.js, Bootstrap, Java, Jackson, Hibernate ORM, MySQL). 
+Whenever possible, ensure that software can be deployed on a variety of commodity hardware types| Our prototype is deployed on Tomcat server that runs seamlessly on Windows/Linux - it will deploy the same on a variety of hardware platforms. The UI was developed and tested to work on multiple devices using a responsive design.
+Ensure that each project has clear, understandable instructions for setting up a local development environment, and that team members can be quickly added or removed from projects | We developed clear and understandable setup and deployment instructions. The deployment process is fully automated using DevOps tools such as Jenkins.
 Consider open source software solutions at every layer of the stack | Our entire application stack is open source. 
 **Key Questions** |**Answers**
-What is your development stack and why did you choose it? | Our stack is: Bootstrap, Javascript, Angular, jQuery, SASS, Font-awesome, JAWT, Guava, Gulp, WAVE, NGINX, Java, Dropwizard, Jetty, Jersey, Jackson, Hibernate ORM, Gradle, Flyway, PostgreSQL, GitHub, Jenkins, Docker, Protractor, Jasmine, Junit 4, and Mockito.
+What is your development stack and why did you choose it? | Our stack is: 
+    Front end
+        Bootstrap v3.3.7
+        Javascript
+        Angular.js v1.5.8
+        jQuery v3.1.1
+        NgMap v1.17.3
+        angular-input-stars-directive v1.5.5
+        eonasdan-bootstrap-datetimepicker v4.17.42
+    Middleware
+        Web Server – Tomcat 8.5.5
+    Back end
+        Java 8.0
+        spring-data-rest-webmvc v2.5.2
+        Hibernate ORM v4.2.4.FINAL
+    Database – mySQL
+        Version 5.5.52.
 Which databases are you using and why did you choose them? | We selected PostgreSQL due its large feature base and open source licensing. We elected to utilize a RDBMS as this data structure is conducive for both application functions and reporting needs typically encountered within HHS based applications. 
 How long does it take for a new team member to start developing? | Less than an hour.
 
