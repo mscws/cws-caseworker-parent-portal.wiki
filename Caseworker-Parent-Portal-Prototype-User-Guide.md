@@ -35,7 +35,7 @@ It’s important to be able to search for childcare providers using multiple lan
 
 At the top of a page, select a preferred language from the list. You can select a preferred language on any page.
 
-[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-05_Select%20Language.png]]
+[[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-06_Select%20Language.png]]
 
 ## Report an issue
 
