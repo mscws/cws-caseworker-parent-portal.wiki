@@ -4,7 +4,7 @@
     * As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
   * Basic Flow:
     
-  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Test%20Cases/CWS%20UAT%20Test%20Cases.xlsx) and reference TC-01 and TC-02
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-01 and TC-02
 
 1. Work-flow 2: Child Care Provider Basic Search 
   * Brief Description:
@@ -13,7 +13,7 @@
       * On entering search parameter and clicking on search button user navigates to List of provider page
       * User can refine the search by using different filter criteria Country, city, provider and quality star rating
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-03 and TC-04
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-03 and TC-04
 
 1. Work-flow 3: Child Care Provider Advanced Search 
   * Brief Description:
@@ -24,7 +24,7 @@
       * Advance search support different age groups 
       * Advance search can support multiple special needs
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-05
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-05
 
 1. Work-flow 4: Child Care Provider Map Search
   * Brief Description:
@@ -35,7 +35,7 @@
       * Advance search support different age groups 
       * Advance search can support multiple special needs
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-06 and TC-07
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-06 and TC-07
 
 1. Work-flow 5: Filtering and Sorting Search Results
   * Brief Description:
@@ -44,7 +44,7 @@
       * In Search result screen user can filter the results with different filter options like provider type, star rating etc.…
       * In Search result screen user can sort the results in alphabetical order, etc.…
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-08 and TC-09
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-08 and TC-09
 
 1. Work-flow 6: Multi-Language
   * Brief Description:
@@ -53,7 +53,7 @@
       * Each page must contain multi language options
       * User can change to different language (such as English, Spanish, Vietnamese, etc.) from any page
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-10
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-10
 
 1. Work-flow 7: Provider Details Page 
   * Brief Description:
@@ -61,7 +61,8 @@
   * Basic Flow:
       * Provider search screen user can see the details of each provider by clicking on more details.
       * Provider more details displays details like Name, contact, capacity, address, licenses, rating etc.
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-11
+  
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and with reference TC-11
 
 1. Work-flow 8: Schedule Service Provider Appointment
   * Brief Description:
@@ -69,14 +70,16 @@
   * Basic Flow:
       * User can schedule appointment from search result page for any provider
       * User can book an appointment from more details page
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-12 and TC-13
+  
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-12 and TC-13
 
 1. Work-flow 9: Understanding Quality Star Ratings
   * Brief Description:
     * As a caseworker or parent, it would be beneficial to understand what the quality star ratings represent so that I can choose the best provider for a child.
   * Basic Flow:
       * User should get the definitions of all the Quality star rating from search result page
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-14
+  
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-14
 
 1. Work-flow 10: Email or Call Child Care Provider
   * Brief Description:
@@ -86,7 +89,7 @@
       * Search result should display Mail option from which user can directly mail the provider
       * Provider mail id should be default in “TO” field of the mail
 
-  The detailed test steps are covered in the attached “CWS UAT-Test cases.xls” with reference TC-15
+  Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-15
 
 Note: Mobile testing will be focused basically for screen UI as provided in the High fidelity prototype design (HFPD)
 
