@@ -1,6 +1,6 @@
 This prototype is based on a JavaScript based front end application and Java based backend set of RESTful API. Data is stored within a MySQL relational database. An overview of the major system components is provided in the diagram and summary below:
 
-![Unisys Prototype Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/CWSArchitecture%20.PNG)
+![Unisys Prototype Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/Architecture%20.PNG)
 
 * Front End Application - Angular.js and HTML5
 * Front End Web Framework - Bootstrap
