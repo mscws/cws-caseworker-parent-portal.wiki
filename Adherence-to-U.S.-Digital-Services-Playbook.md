@@ -44,7 +44,7 @@ How does the service’s design visually relate to other government services? | 
 **Checklist** |**What we did**
 :------------- |:-------------
 Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed	 | We focused on the MVP and placed the remaining stories in the icebox (low-priority backlog)
-Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint with users. *(2f)*
+Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint with users.
 Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated via Skype Meetings and Lync. Our daily scrum meetings were facilitated via Skype and were kept to 15 minutes. 
 Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised of 2 developers (front-end and back-end), one Agile Coach / Scrum Master, one User Researcher/Usability Tester, one Tech Writer and the Product Manager
 Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”	| Our Product Manager developed and prioritized user stories in the product backlog. 
@@ -57,7 +57,7 @@ Which version control system is being used? | GitHub
 How are bugs tracked and tickets issued? What tool is used? | Pivotal Tracker
 How is the feature backlog managed? What tool is used? | The feature backlog is managed during the Product Backlog Refinement meeting. This is a workshop or series of workshops where the top priority backlog items are discussed and analyzed. Techniques such as User Stories and Lean Requirements are used to bring items to meet the Definition of Done. Pivotal Tracker.
 How often do you review and re-prioritize the feature and bug backlog? | We conduct Product Backlog Refinement meetings twice a week on Tuesdays and Thursdays for about 2 hours per meeting.
-How do you collect user feedback during development? How is that feedback used to improve the service?	| Notes taken during focus group sessions and via the feedback feature in the InVision prototyping tool. Demoing the product to end users affords you the opportunity to capture their feedback in either new features/user stories, making appropriate changes to existing user stories or removing existing features/user stories.
+How do you collect user feedback during development? How is that feedback used to improve the service?	| Notes taken during focus group sessions and via the feedback feature in the JustInMind prototyping tool. Demoing the product to end users affords you the opportunity to capture their feedback in either new features/user stories, making appropriate changes to existing user stories or removing existing features/user stories.
 At each stage of usability testing, which gaps were identified in addressing user needs?	| Users identified inefficiencies and confusing paths in the early workflow design. Subsequent iterations improved that flow, and user testing verified the changes were effective.
 
 
