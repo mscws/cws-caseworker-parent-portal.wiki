@@ -1,17 +1,17 @@
 # Testing Work-Flow
 1. Work-flow 1: To access the app through mobile (phone/tab) browser
   * Brief Description:
-    * As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
+    - As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
   * Basic Flow:
     
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-01 and TC-02
 
 1. Work-flow 2: Child Care Provider Basic Search 
   * Brief Description:
-    * As a caseworker or parent, I would like to perform a basic search for child care providers so that I can choose the best provider for a child.
+    - As a caseworker or parent, I would like to perform a basic search for child care providers so that I can choose the best provider for a child.
   * Basic Flow:
-      * On entering search parameter and clicking on search button user navigates to List of provider page
-      * User can refine the search by using different filter criteria Country, city, provider and quality star rating
+      1. On entering search parameter and clicking on search button user navigates to List of provider page
+      2. User can refine the search by using different filter criteria Country, city, provider and quality star rating
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-03 and TC-04
 
