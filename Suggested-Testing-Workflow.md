@@ -1,12 +1,12 @@
 # Testing Work-Flow
-**1. Work-flow 1: To access the app through mobile (phone/tab) browser**
+1. **Work-flow 1: To access the app through mobile (phone/tab) browser**
   * Brief Description:
     * As a caseworker or parent, I would like to access the MSCWS portal via mobile (phone/tab) browser
   * Basic Flow:
     
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-01 and TC-02
 
-**1. Work-flow 2: Child Care Provider Basic Search**
+1. **Work-flow 2: Child Care Provider Basic Search**
   * Brief Description:
     * As a caseworker or parent, I would like to perform a basic search for child care providers so that I can choose the best provider for a child.
   * Basic Flow:
@@ -15,7 +15,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-03 and TC-04
 
-1. Work-flow 3: Child Care Provider Advanced Search 
+1. **Work-flow 3: Child Care Provider Advanced Search** 
   * Brief Description:
     * As a caseworker or parent, I would like to perform a advanced search for child care providers so that I can choose the best provider for a child.
   * Basic Flow:
@@ -26,7 +26,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-05
 
-1. Work-flow 4: Child Care Provider Map Search
+1. **Work-flow 4: Child Care Provider Map Search**
   * Brief Description:
     * As a caseworker or parent, I would like the option to search for child care providers within a certain radius of my location via a map so that I can choose the best provider for a child.
   * Basic Flow:
@@ -37,7 +37,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-06 and TC-07
 
-1. Work-flow 5: Filtering and Sorting Search Results
+1. **Work-flow 5: Filtering and Sorting Search Results**
   * Brief Description:
     * As a parent, I want the display of search results to be sort-able and filterable so that I am able to quickly decide on a provider.
   * Basic Flow:
@@ -46,7 +46,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-08 and TC-09
 
-1. Work-flow 6: Multi-Language
+1. **Work-flow 6: Multi-Language**
   * Brief Description:
     * As a caseworker, the child care provider systems should support multi-languages (such as English, Spanish, Vietnamese, etc.) so that we are able to help and communicate via web with different nationalities.
   * Basic Flow:
@@ -55,7 +55,7 @@
 
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-10
 
-1. Work-flow 7: Provider Details Page 
+1. **Work-flow 7: Provider Details Page** 
   * Brief Description:
     * As a caseworker or parent, I would like to see more details about the provider so that I can make an informed decision..
   * Basic Flow:
@@ -64,7 +64,7 @@
   
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and with reference TC-11
 
-1. Work-flow 8: Schedule Service Provider Appointment
+1. **Work-flow 8: Schedule Service Provider Appointment**
   * Brief Description:
     * As a caseworker or parent, I would like to schedule a service provider appointment for a child so that we can further assess the provider.
   * Basic Flow:
@@ -73,7 +73,7 @@
   
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-12 and TC-13
 
-1. Work-flow 9: Understanding Quality Star Ratings
+1. **Work-flow 9: Understanding Quality Star Ratings**
   * Brief Description:
     * As a caseworker or parent, it would be beneficial to understand what the quality star ratings represent so that I can choose the best provider for a child.
   * Basic Flow:
@@ -81,7 +81,7 @@
   
   Please find the detailed test steps [here](https://github.com/mscws/cws-caseworker-parent-portal/tree/master/Test%20Cases) and reference TC-14
 
-1. Work-flow 10: Email or Call Child Care Provider
+1. **Work-flow 10: Email or Call Child Care Provider**
   * Brief Description:
     * As a caseworker or parent, I would like to email or call providers directly from State of Mississippi CWS website to ensure ease of usability.
   * Basic Flow:
