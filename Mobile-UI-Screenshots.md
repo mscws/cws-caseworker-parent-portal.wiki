@@ -8,7 +8,8 @@ The basic search Page :
 The search results Page (List view) 
 
 ***
-![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/ProviderList.PNG)
+
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_List%20View%20Mobile.png)
 
 The search results page  ( Map View)
 
