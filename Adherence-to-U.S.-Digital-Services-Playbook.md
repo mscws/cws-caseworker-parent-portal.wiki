@@ -52,7 +52,7 @@ Use a source code version control system | We utilized GitHub for our source cod
 Give the entire project team access to the issue tracker and version control system | All team members had access to Pivotal Tracker and GitHub.
 Use code reviews to ensure quality | Frequent code reviews were conducted amongst development team members.
 **Key Questions** |**Answers**
-How long does it take for a production deployment? | Our automated continuous integration pipeline (Jenkins / Docker) completes a build/deploy cycle within minutes.
+How long does it take for a production deployment? | Our automated continuous integration pipeline (Jenkins) completes a build/deploy cycle within minutes.
 Which version control system is being used? | GitHub
 How are bugs tracked and tickets issued? What tool is used? | Pivotal Tracker
 How is the feature backlog managed? What tool is used? | The feature backlog is managed during the Product Backlog Refinement meeting. This is a workshop or series of workshops where the top priority backlog items are discussed and analyzed. Techniques such as User Stories and Lean Requirements are used to bring items to meet the Definition of Done. Pivotal Tracker.
