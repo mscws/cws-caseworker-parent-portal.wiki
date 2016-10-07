@@ -21,7 +21,7 @@ What were the key findings?	 | The users were concerned about the standards of p
 How were the findings documented?  | Where can future team members access the documentation?	 | Users were given the ability to provide comments directly in the prototype tool (Balsamiq)or inline comments on the pdf;User researcher compiled the feedback and published to the project's GitHub repository.
 How often are you testing with real people? | Every 2 or 3 days on this engagement.
 
-Play 2: Address the whole experience, from start to finish
+## Play 2: Address the whole experience, from start to finish
 **Checklist** |**What we did**
 :------------- |:-------------
 Understand the different points at which people will interact with the service – both online and in person |We received input from our research participants, regarding how parents typically find and evaluate child care providers both online and in person.  
