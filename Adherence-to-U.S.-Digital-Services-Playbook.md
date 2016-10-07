@@ -118,37 +118,37 @@ Static assets are served through a content delivery network | We did not configu
 Application is hosted on commodity hardware| AWS utilizes an underlying commodity hardware based infrastructure. 
 **Key Questions** |**Answers**
 Where is your service hosted? | The prototype is hosted in Amazon Web Services (AWS) US-WEST (Oregon) data center.
-What hardware does your service use to run? | As an IaaS consumers are abstracted from the underlying hardware. AWS utilizes engineered infrastructure based on commodity servers.
+What hardware does your service use to run? | As IaaS consumers are abstracted from the underlying hardware, AWS utilizes engineered infrastructure based on commodity servers.
 What is the demand or usage pattern for your service? | TBD in future sprint(s)
 What happens to your service when it experiences a surge in traffic or load? | In an actual production environment, we would configure auto-scaling to add server during a surge and remove them as workload is reduced.
-How much capacity is available in your hosting environment? | AWS provides an extremely large capacity within reach Region (data center). Large scale applications (e.g. NetFlix) utilize AWS. Amazon also provides for scalability by deploying application across Regions.
-How long does it take you to provision a new resource, like an application server? | Minutes
-How have you designed your service to scale based on demand? | AWS monitoring triggers auto-scaling when pre-detertmined thresholds are reached
-How are you paying for your hosting infrastructure (e.g., by the minute, hourly, daily, monthly, fixed)? | Metered by hour
+How much capacity is available in your hosting environment? | AWS provides an extremely large capacity within each region (data center). Large scale applications (e.g. NetFlix) utilize AWS. Amazon also provides for scalability by deploying application across regions.
+How long does it take you to provision a new resource, like an application server? | A new resource can be provisioned within a few minutes.
+How have you designed your service to scale based on demand? | AWS monitoring triggers auto-scaling when predetermined thresholds are reached.
+How are you paying for your hosting infrastructure (e.g., by the minute, hourly, daily, monthly, fixed)? | Metered by the hour.
 Is your service hosted in multiple regions, availability zones, or data centers? | Multiple availability zones: US-WEST-2B & US-WEST-2C
-In the event of a catastrophic disaster to a datacenter, how long will it take to have the service operational? | A single datacenter outage will not affect the operation of the application
+In the event of a catastrophic disaster to a datacenter, how long will it take to have the service operational? | A single datacenter outage will not affect the operation of the application.
 What data redundancy do you have built into the system, and what would be the impact of a catastrophic data loss? | Our MySQL database can be replicated across AWS Availability Zones via the Relational Database Services. Failure of a single Availability Zone does not affect system availability or create data loss.
 How often do you need to contact a person from your hosting provider to get resources or to fix an issue? | Resources are provisioned through a self-service portal and auto-scaling. Fix support support is available as needed, but has not been necessary in our experience.
 
 ## Play 10: Automate testing and deployments 
 **Checklist** |**What we did**
 :------------- |:-------------
-Create automated tests that verify all user-facing functionality | We developed unit tests for all features and use JUnit 4. The unit tests are run automatically as part of the continuous integration. We also implemented Selenium based functional tests included as part of our automated deployment process. *(2k)*
-Create unit and integration tests to verify modules and components | Both automated unit and integration tests are included in our continuous integration process (Jenkins). *(2l)*
-Run tests automatically as part of the build process | Jenkins automatically executes unit and integration tests as part of the build process
-Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques	| Jenkins automatically deploys successful builds
+Create automated tests that verify all user-facing functionality | We developed unit tests for all features and use JUnit 4. The unit tests are run automatically as part of the continuous integration. We also implemented Selenium based functional tests included as part of our automated deployment process. 
+Create unit and integration tests to verify modules and components | Both automated unit and integration tests are included in our continuous integration process (Jenkins). 
+Run tests automatically as part of the build process | Jenkins automatically executes unit and integration tests as part of the build process.
+Perform deployments automatically with deployment scripts, continuous delivery services, or similar techniques	| Jenkins automatically deploys successful builds.
 Conduct load and performance tests at regular intervals, including before public launch	| In an actual production project, we would incorporate performance/load testing in our continuous integration pipeline.
 **Key Questions** |**Answers**
 What percentage of the code base is covered by automated tests? | Automated testing covers major features and business processes within the application. In an actual production effort, we would create additional automated tests to address more complex testing scenarios. Our Agile based practice used on projects incrementally expands our library of tests over time.
-How long does it take to build, test, and deploy a typical bug fix? | Minutes
-How long does it take to build, test, and deploy a new feature into production?| 1 sprint
+How long does it take to build, test, and deploy a typical bug fix? | All of the identified activities can be completed within a few minutes.
+How long does it take to build, test, and deploy a new feature into production?| Within one two week sprint.
 How frequently are builds created?	Each commit; Many times each day | Many times each day. Over our 15 day development cycle we completed over 120 builds.
-What test tools are used?	| Junit 4; Selenium
+What test tools are used?	| Junit 4; Selenium.
 Which deployment automation or continuous integration tools are used? | Jenkins
-What is the estimated maximum number of concurrent users who will want to use the system| Targeting 200 for prototype purposes
-How many simultaneous users could the system handle, according to the most recent capacity test? | Due to limited time we did not conduct performance/load testing. In an actual production project we incorporate performance/load testing into our continuous integration pipelines. Our application is deployed over multiple virtual servers and will scale beyond the anticipated load generated during the prototype evaluation.
+What is the estimated maximum number of concurrent users who will want to use the system| Targeting 200 for prototype purposes.
+How many simultaneous users could the system handle, according to the most recent capacity test? | Due to the nature of the project, we did not conduct performance/load testing. In an actual production project we incorporate performance/load testing into our continuous integration pipelines. Our application is deployed over multiple virtual servers and will scale beyond the anticipated load generated during the prototype evaluation.
 How does the service perform when you exceed the expected target usage volume? Does it degrade gracefully or catastrophically?	| Our infrastructure architecture supports auto-scaling of the underlying servers. Additionally, thresholds are in place to preserve a percentage of capacity during rolling deployments of the application.
-What is your scaling strategy when demand increases suddenly| When AWS monitoring detects demand has hit predetermined threshold, triggers AWS to scale up more capacity
+What is your scaling strategy when demand increases suddenly| When AWS monitoring detects demand has hit predetermined threshold, triggers AWS to scale up more capacity.
 
 
 
