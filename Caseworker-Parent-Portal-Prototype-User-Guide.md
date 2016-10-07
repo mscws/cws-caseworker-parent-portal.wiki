@@ -1,5 +1,5 @@
 # User Guide
-This User Guide is intended to help first-time users easily search and find quality childcare providers as part of the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. It provides an overview of the basic tasks you will perform as a parent or caseworker to help you choose the best provider for a child. 
+This User Guide is intended to help first-time users easily search and find quality child care providers as part of the Mississippi Department of Human Services (MDHS) Child Care Provider Search website. It provides an overview of the basic tasks you will perform as a parent or caseworker to help you choose the best provider for a child. 
 
 This User Guide includes the following topics:
 
