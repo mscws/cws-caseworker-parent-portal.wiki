@@ -47,5 +47,11 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 
 Jenkins maintains a manifest of build history. Detailed information on the results of builds and tests is maintained in the underlying tools.
 
-As evidence of our use of continuous integration for build, test and deploy we have included the screenshots below of our continuous integration automation which was an important part of completing the prototype in our 15 day development period. 
+We also implemented a continuous monitoring of the environments including the continuous integration server and associated servers in the continuous integration pipeline. Here are some of the screenshots of the monitoring dashboard.
+
+**Monitoring Dashboard**
+![Monitoring Dashboard](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/monitoring01.PNG)
+
+**Monitoring Graphs**
+![Monitoring Graphs](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/monitoring02.PNG)
 
