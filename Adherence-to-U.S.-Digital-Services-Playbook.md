@@ -1,5 +1,5 @@
 #U.S. Digital Services Playbook 
-Per the RFI, we followed all of the applicable playbook plays for the prototype. 
+Per the RFP, we followed all of the applicable playbook plays for the prototype. 
 
 ## Play 1: Understand what people need
 **Checklist** |**What we did**
