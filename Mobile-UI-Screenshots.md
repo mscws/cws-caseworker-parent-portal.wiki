@@ -47,5 +47,6 @@ The Report Issues page:
 
 ***
 
-![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06%20Report%20Issues%20Mobile2.png
+https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Report%20Issues%20screen4.png
+![](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/Report%20Issues%20screen4.png
 )
