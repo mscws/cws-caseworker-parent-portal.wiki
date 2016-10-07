@@ -3,7 +3,7 @@ We used responsive design principles to design and develop this application. Thi
 The Basic Search page : 
 ***
 
-![Basic search page](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06_Basic%20Search%20Mobile.png)
+![Basic search page](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/Assets/2016-10-06%20Basic%20Search%20Mobile.png)
 
 The Search Results page (List View): 
 
