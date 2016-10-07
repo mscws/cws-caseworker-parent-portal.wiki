@@ -19,7 +19,7 @@ This User Guide includes the following topics:
 
 ## Welcome
 
-Welcome to the Mississippi Department of Human Services (MDHS) Childcare Provider Search website. As a caseworker or parent, choosing the best child care provider is essential to the growth and well-being of any child in your care. It’s imperative that you have tools that enable you to quickly and easily locate quality child care providers in your vicinity and throughout the state. You may have special needs or preferences that you’d like a provider to accommodate. 
+Welcome to the Mississippi Department of Human Services (MDHS) Child Care Provider Search website. As a caseworker or parent, choosing the best child care provider is essential to the growth and well-being of any child in your care. It’s imperative that you have tools that enable you to quickly and easily locate quality child care providers in your vicinity and throughout the state. You may have special needs or preferences that you’d like a provider to accommodate. 
 
 This website will enable you to quickly and easily locate child care providers based on criteria you enter, and you can view results based on what’s most important to you. You can also communicate with specific providers using convenient email and online appointment booking tools to follow-up personally and gather additional information as you desire.
 
@@ -29,7 +29,7 @@ To access the Child Care Provider Search website, go to http://52.24.122.11:8080
 
 ## Select language
 
-It’s important to be able to search for child care providers using multiple languages to assist and support multilingual populations. This website makes it easy to search for childcare providers using multiple languages.
+It’s important to be able to search for child care providers using multiple languages to assist and support multilingual populations. This website makes it easy to search for child care providers using multiple languages.
 
 ### To select a language:
 
@@ -56,7 +56,7 @@ You can easily stop or cancel an action at any time. Simply click **Cancel** to 
 
 At the bottom of a page, click **Cancel**. You are returned to the previous page with no action taken.
 
-## Find childcare providers
+## Find child care providers
 
 As a caseworker or parent, you must be able to quickly and easily locate appropriate child care providers that meet your specific needs in order to choose the best provider for a child. This website allows you to quickly search for cchild care providers statewide using specific criteria tailored to your needs.
 
@@ -120,7 +120,7 @@ Search results can be further filtered to customize your view. You can filter re
 1. On the Search For Child Care Providers page, select **List View** to view a list of child care providers that meet your search criteria. 
 2. (Optional): Select one or more filters to customize your list to focus on specific provider characteristics. You can filter the list by Provider Type, Quality Rating, and License Type.
 3. (Optional): Click **More Details** to view additional details for a selected provider, including working hours, contact person, email, address, provider capacity, and a description of services provided.
-4. (Optional): Click **Book Appointment** to request an appointment with a selected childcare provider. See Book an appointment with a child care provider.
+4. (Optional): Click **Book Appointment** to request an appointment with a selected child care provider. See Book an appointment with a child care provider.
 5. (Optional): Click [[https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/2016-10-04_Portal%20Email%20Icon.png]]  **(email icon)** to compose and send an email message to a selected child care provider. See Send an email to a child care provider.
 6. (Optional): Click **Learn about Star Ratings** to learn more about how child care providers are rated using Mississippi’s tiered quality rating and improvement system.
 7. (Optional): To modify your search, select one or more new search parameter(s) at the top of the page and click **Search**, or click **Reset** to begin your search again.
@@ -164,12 +164,12 @@ If you’d like to follow up with a potential child care provider in person, it�
 
 1. On the Search For Child Care Providers page, enter your search criteria by selecting a County, City, Provider Type, and/or Quality Star Rating, or enter a specific provider name.
 2. Select **List View**.
-3. (Optional): To perform an advanced search for child care providers, click **Advanced Search >**. Additional advanced search fields appear. See Find childcare providers using an advanced search.
+3. (Optional): To perform an advanced search for child care providers, click **Advanced Search >**. Additional advanced search fields appear. See Find child care providers using an advanced search.
 4. Click **Search**. 
 5. Click **Book Appointment** to request an appointment with a selected child care provider. The Book an Appointment page appears.
 6. Type your First Name, Last Name, Address (including County, City, Zip Code), Email ID, and Telephone Number in the boxes provided.
 7. Select or type a Date when you would like to book an appointment (Choose Date).
-8. Select the Number of Children for which childcare is needed.
+8. Select the Number of Children for which child care is needed.
 9. (Optional): To clear and reset previously entered information, click **Reset**. 
 10. (Optional): To cancel booking an appointment, click **Cancel**.
 11. Click **Request Appointment**. A message appears confirming that your request for an appointment has been received and someone will be in touch with you shortly.
@@ -177,6 +177,6 @@ If you’d like to follow up with a potential child care provider in person, it�
 
 ## Conclusion
 
-Congratulations! You’ve seen how easy it is to use the MDHS Childcare Provider Search website to search and locate quality child care providers throughout the state who meet your specific needs. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
+Congratulations! You’ve seen how easy it is to use the MDHS Child Care Provider Search website to search and locate quality child care providers throughout the state who meet your specific needs. You’ve also learned how you can easily communicate with providers using convenient email and online appointment booking tools to follow-up and gather additional information as needed. Having used the tools on this website, you’re now ready to quickly and easily gather essential information to help choose the best provider for any child in your care.
 
 
