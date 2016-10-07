@@ -9,5 +9,5 @@ As a parent, I would like to add comments or details regarding my child so that 
 ## Partial/Soundex Search
 As a parent, I would like a feature that allows for partial/soundex search on Provider Name so that I can easily find a provider.
 
-Autocomplete of Provider Name
+## Autocomplete of Provider Name
 1. As a parent, I would like a feature that allows for autocomplete of Provider Name so that I can easily find a provider.
