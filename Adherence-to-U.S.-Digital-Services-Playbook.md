@@ -77,8 +77,8 @@ At each stage of usability testing, which gaps were identified in addressing use
 **Checklist** |**What we did**
 :------------- |:-------------
 A product owner has been identified | Christopher Cox was identified as the product owner
-All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Chris was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
-The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Chris has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
+All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Christopher was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
+The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Christopher has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
 **Key Questions** |**Answers**
 Who is the product owner?	| Christopher Cox
 What does it take for the product owner to add or remove a feature from the service? | Christopher prioritized work through product backlog grooming and sprint planning. 
