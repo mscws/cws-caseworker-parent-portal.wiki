@@ -24,25 +24,24 @@ The core result areas of Team UX are as shown below.
 
 During this phase we tried to hypothesize few UX strategies which can delight users. These hypothesis were to to be converted into paper prototype and then get them validated with the end users. These hypothesis were: 
 
-* People would love an intelligent search which will reduce their burden of giving too many inputs before doing search.
-* Parents would like to see the providers recommended by the people in their network
-* People would like a search experience which is minimalistic in design 
-* People would love to see their own recent searches and what other people in their city are searching.
-* User would like the idea of more visual representation of content.
-* Users would love fly out kind of filters which would let them slice and dice result set
+* Parents would like a search experience with a simple, intuitive design.
+* Parents would like to book appointments from directly within the search pages.
+* Parents would like to see testimonials for each providers along with their quality ratings.
+* Parents would like to see available hours for each providers along with other criteria that will inform their placement decision.
+* Parents would like an intelligent search which will reduce their burden of giving too many inputs before doing search.
+
 
 # Experiment Phase: 
 
 * Paper prototypes comprising the above assumptions were created and
-*  3 different parents were asked to provide feedback on design.
+*  8 different Mississippi residents (all parents) were asked to provide feedback on design.
 
 ## What did we learn? 
 
-1. Users didn't care much about fancy features.
-2. They did appreciate minimalism
-3. User cared whether the provider was licensed or not.
-4. Even if they had multiple children to be placed, they wanted to search for one child type at a time rather than going for all in one go. 
-5. Pictures play an important part in decision of users to select a provider.
+1. Research participants didn't care much about fancy features.
+2. Research participants appreciated a simple design requiring very little navigation. 
+3. Research participants rated quality ratings and location as the primary criteria for making a placement.
+4. Research participants appreciated having multiple contact methods presented to them in the search results.
 
 
 During the Inspiration phase, the team worked through a series of exercises that helped foster understanding of the users and their needs by observing what they do and asking about their hopes and desires for the system. Exercises included:
@@ -59,20 +58,14 @@ A lot. In fact almost 80% of design decisions were made building/rebuilding, rep
 
 ## Interviews
 
-1:1 and group interviews were used to gain insight into what the users want. We included one real case worker and a few staff members that are not participating on the project. In order to simulate target audience members, the staff were given the list of requirements from the RFI: “The working prototype will be an application that will allow parents of foster kids to establish and manage their profile, and view children's residential facilities in their zip code, and communicate with the case worker via a private inbox. The working prototype will access open data through the HHS API to retrieve data about foster family agency locations that are nearby.”
+1:1 and group interviews were used to gain insight into what the users want. Our research participants were made up of eight different Mississippi parents representing various family structures, ethnicities and socio-economic groups. In order to simulate target users, the research participants were originally provided access to the current MDHS child care provider search tool. The existing search tool was used as a baseline for proceeding steps in the design process.
 
 ## Defining the Audience (User Research)
 
-The initial set of audience selected to validate the design were 3 employees of Unisys who have kids with age ranging 1 yr. to 11 yrs. These employees were not part of design or development team. Subsequent to their feedback and refinements on design approach, the low fidelity prototypes were created. The audience for low fidelity prototype were actual parents staying in state of Mississippi. The interaction with them was performed by a professional User researcher.  
-
-We defined 2 user personas for basic audience types based on the user research conducted by the product owner.
-
-Persona 1: A single working woman with a 1 year old son
-
-Persona 2: A case worker in YAZOO city with a responsibility to place a 5 year old hearing impaired boy to a provider 
+As noted above, the initial set of audience selected to validate the design were eight Mississippi parents who have kids ages 1-10. The parents responded to a request for volunteers to participate in a child care survey. Subsequent to their feedback and refinements on design approach, the low fidelity prototypes were created. The interaction with them was performed by a our user researcher.  Additionally, we used the feedback gathered from the case worker web conference to inform some design considerations. 
 
 ## Usability and UX testing.
- The candidates persona conforming to Persona defined above were provided with prototypes and user stories. They were asked to accomplish the tasks while talking aloud. The expressions, confusions, moments of joy, happiness, fluency of execution of tasks were observed by the usability team. 
+The research participants defined above were provided with prototypes and user stories. They were asked to accomplish the tasks while talking aloud. The behavior and execution of tasks were observed by the user research and communicated to the development team. 
 
  ## Prototype Refinement.
 
