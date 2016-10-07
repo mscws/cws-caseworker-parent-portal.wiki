@@ -16,9 +16,8 @@ Who are your primary users?	| Parents interacting with Child Protective Services
 What user needs will this service address? |	Provide tools for parents and/or CPS workers to easily identify child care resources.
 Why does the user want or need this service? |	The search page empowers eligible parents (or CPS workers acting on their behalf) to select quality child care that meets the needs of their family.
 Which people will have the most difficulty with the service? | People with little or no experience of using browser or mobile based applications.
-Which research methods were used?	 | Qualitative - 1:1 and group interviews, focus groups.
-Quantitative – Online survey, telephone interviews.
-What were the key findings?	 | Functionality was more important than flair. Users wanted the search page to provide details (e.g. available hours, capacity, quality rating) that would help them immediately narrow down their search results. Additionally, they wanted to attain information (contact info, appointment schedule) from the search that would allow easy communication with the provider.  
+Which research methods were used? | Qualitative - 1:1 and group interviews, focus groups.Quantitative – Online survey, telephone interviews.
+What were the key findings? | Functionality was more important than flair. Users wanted the search page to provide details (e.g. available hours, capacity, quality rating) that would help them immediately narrow down their search results. Additionally, they wanted to attain information (contact info, appointment schedule) from the search that would allow easy communication with the provider.  
 How were the findings documented?  | Surveys, design notes and user stories. Additionally, research participannts were given the ability to provide comments directly in the prototype tool (Balsamiq) or inline comments in the pdf presentation provided to them. The User researcher compiled the feedback and published to the project's GitHub repository.
 How often are you testing with real people? | Every 2 or 3 days on this engagement.
 
