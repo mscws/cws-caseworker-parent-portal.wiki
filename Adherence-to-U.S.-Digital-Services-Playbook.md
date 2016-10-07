@@ -22,15 +22,16 @@ How were the findings documented?  | Where can future team members access the do
 How often are you testing with real people? | Every 2 or 3 days on this engagement.
 
 Play 2: Address the whole experience, from start to finish
-Checklist	What we did
-Understand the different points at which people will interact with the service – both online and in person	We received input from our research participants, regarding how parents typically find and evaluate child care providers both online and in person.  
-Identify pain points in the current way users interact with the service, and prioritize these according to user needs	Our research participants were unaware of any online child care search tool. They indicated that all forms of communications and information gathering were performed via face-to-face interactions. The lack of online information leads to useless travel to child care center that do not met the need of their children and causes unnecessary delays in finding suitable providers. 
-Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service	One example is our inclusion of booking appointment/email functionality for direct communication to the child care providers.
-Key Questions	Answers
-What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with?	Our research participants indicated that they typically will leave voicemail messages with the child care providers that go unreturned (due to child care providers focusing attention to children under their care). This forces the research participants to physically visit the child care provider to gather sufficient information in making a child care decision. The hope is that email functionality, along with details such as capacity, available hours and acceptance criteria, streamline the interaction between the parents and the providers.
-Where are user pain points in the current way people accomplish the task?	Time delays in communications; lack of readily available information related to the provider.
-Where does this specific project fit into the larger way people currently obtain the service being offered?	It modernizes a communication channel between parents and child care providers.
-What metrics will best indicate how well the service is working for its users?	User feedback; user satisfaction; child care placement figures.
+**Checklist** |**What we did**
+:------------- |:-------------
+Understand the different points at which people will interact with the service – both online and in person |We received input from our research participants, regarding how parents typically find and evaluate child care providers both online and in person.  
+Identify pain points in the current way users interact with the service, and prioritize these according to user needs | 	Our research participants were unaware of any online child care search tool. They indicated that all forms of communications and information gathering were performed via face-to-face interactions. The lack of online information leads to useless travel to child care center that do not met the need of their children and causes unnecessary delays in finding suitable providers. 
+Design the digital parts of the service so that they are integrated with the offline touch points people use to interact with the service | One example is our inclusion of booking appointment/email functionality for direct communication to the child care providers.
+**Key Questions** |**Answers**
+What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | Our research participants indicated that they typically will leave voicemail messages with the child care providers and, due to child care providers focusing attention to children under their care), would not receive immediate return calls, or would receive return calls at inconvenient hours. This forces the research participants to physically visit the child care provider to gather sufficient information in making a child care decision. The hope is that email functionality, along with details such as capacity, available hours and acceptance criteria, streamline the interaction between the parents and the providers.
+Where are user pain points in the current way people accomplish the task? | Time delays in communications; lack of readily available information related to the provider.
+Where does this specific project fit into the larger way people currently obtain the service being offered? | The project modernizes a communication channel between parents and child care providers.
+What metrics will best indicate how well the service is working for its users? | User feedback; user satisfaction; child care placement figures.
 
 
 ## Play 3: Make it simple and intuitive
