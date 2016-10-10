@@ -9,7 +9,7 @@
 * All code reviewed and verified with proper documentation
 
 ## User Interface Components
-* Use story requirements and acceptance testing complete
+* User story requirements and acceptance testing complete
 * All code reviewed and verified with proper documentation
 * Run without errors using automated unit testing
   * Automated unit testing checked into GitHub at same time as related code
