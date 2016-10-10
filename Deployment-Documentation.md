@@ -9,7 +9,7 @@ The CI Job in Jenkins (Mississippi_Deploy4QA) performs the following tasks:
 * Deploy the newer version of the application
 * Run database delta scripts if included in the build
 
-## Deploying the Parent Portal Application to Production Environment (AWS)
+## Deploying the Child Care Provider Search Application to Production Environment (AWS)
 
 The CI Job in Jenkins (Mississippi_deploy2AWS) performs the following tasks:
 * Picks up the latest binaries from Nexus Repository
