@@ -5,3 +5,5 @@
 * NOTE: There maybe firewall constraints with client's internal environment connecting to AWS.
 
 * ASSUMPTION: The prototype was deployed in public cloud AWS and it was assumed that the client network has access to AWS.
+
+* ASSUMPTION: The 13 Plays from the U.S. Digital Services Playbook aren't organized in a prioritized or any given order.
