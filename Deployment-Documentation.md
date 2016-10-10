@@ -1,16 +1,3 @@
-The Parent Portal Application consists of 3 mandatory components. The application requires
-
-1. At least one instance of The CWS Parent Portal UI
-2. At least one instance of the CWS Parent Portal API
-3. A MySQL database, version 5.5
-
-This guide documents the process to run the mandatory components as a series of tasks. 
-
-### Prerequisites
-
-1. RDP access to the respective environments. The RDP ports will have to be open.
-2. Connectivity from the Jenkin CI Server to the deployment target environments.
-
 ### Deployment Procedures
 
 ## Deploying the Parent Portal Application to QA Environment
