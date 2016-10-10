@@ -30,7 +30,7 @@ Design the digital parts of the service so that they are integrated with the off
 **Key Questions** |**Answers**
 What are the different ways (both online and offline) that people currently accomplish the task the digital service is designed to help with? | Our research participants indicated that they typically will leave voicemail messages with the child care providers and, due to child care providers focusing attention to children under their care), would not receive immediate return calls, or would receive return calls at inconvenient hours. This forces the research participants to physically visit the child care provider to gather sufficient information in making a child care decision. The hope is that email functionality, along with details such as capacity, available hours and acceptance criteria, streamline the interaction between the parents and the providers.
 Where are user pain points in the current way people accomplish the task? | Time delays in communications; lack of readily available information related to the provider.
-Where does this specific project fit into the larger way people currently obtain the service being offered? | The project modernizes a communication channel between parents and child care providers.
+Where does this specific project fit into the larger way people currently obtain the service being offered? | It modernizes a communication channel between parents and child care providers.
 What metrics will best indicate how well the service is working for its users? | User feedback; user satisfaction; child care placement figures.
 
 
