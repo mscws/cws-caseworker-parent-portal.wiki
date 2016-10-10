@@ -39,26 +39,26 @@ What metrics will best indicate how well the service is working for its users? |
 :------------- |:-------------
 Use a simple and flexible design style guide for the service. Use the U.S. Web Design Standards as a default | 	We implemented a simple, responsive and accessible online Design Style Guide (DSG) using bootstrap, html and css. As the style and layouts evolved through the iterations and feedback loops with users, the guide was automatically updated.
 Use the design style guide consistently for related digital services | 	The style guide html and css are intended to be utilized by other related applications.
-Give users clear information about where they are in each step of the process | We used persistent navigation to home on the top header and a clear title on the page to provide user a semblance to which section of application they are in at any given stage.The pages like Basic Search, Results page, Understanding Quality Star Ratings, etc. By virtue of this conventional, the system state is easily conveyed to the user 
+Give users clear information about where they are in each step of the process | Our application does not have multi-step processes. The user enters search criteria and views search results all within one page. Users receive confirmation messages when electing to use the booking appointment and/or email functionality. 
 Follow accessibility best practices to ensure all people can use the service | The design team referenced WCAG 2.0  recommended guidelines to improve  accessibility for the application. The visual elements have been provided with alternate text. The form layout was consciously designed to easy for a text reader application. The application currently doesn’t have any time based media which require accessibility based provisions.
-Provide users with a way to exit and return later to complete the process | Our application does not have multi-step processes, but the application shows the current status each time the user logs back in.We provided save draft/edit wherever it was applicable
-Use language that is familiar to the user and easy to understand | Our user testing pointed out words that we initially used that were unclear to non-technical users. This feedback was used to change the wording in subsequent iterations.
-Use language and design consistently throughout the service, including online and offline touch points | As the CPS agency letterhead consistently displays their logo, we prominently displayed the MDHS logo on the application.
+Provide users with a way to exit and return later to complete the process | Our application does not have multi-step processes, but the application allows for the user to reset filter/search criteria as needed.
+Use language that is familiar to the user and easy to understand | Our user testing pointed out words that we initially used that were unclear to non-technical users. This feedback was used to change the wording in subsequent iterations or to provide ‘Help’ links which provide clarity/definitions.
+Use language and design consistently throughout the service, including online and offline touch points | Our application does not have any offline touch points.
 **Key Questions** |**Answers**
-What primary tasks are the user trying to accomplish? | Search, select suitable providers and communicate with them to place children with them
+What primary tasks are the user trying to accomplish? | View child care providers in their vicinity and state.
 Is the language as plain and universal as possible? | Our user testing verified that we employed plain language.
-What languages is your service offered in? | Our prototype is currently implemented in English, but our framework can easily leverage online translation services and tools to meet the requirement of any standard International language
-If a user needs help while using the service, how do they go about getting it? | Our prototype layout uses the right column for displaying contextual help. This is persistently visible on almost all pages.
-How does the service’s design visually relate to other government services? | We incorporated digital services playbook methods and standards as specified for US govts for developing the prototype.
+What languages is your service offered in? | Our prototype is currently implemented in English, but our framework can easily leverage online translation services and tools to meet the requirement of the other 2 threshold languages (Spanish and Vietnamese) as identified by the State of Mississippi.
+If a user needs help while using the service, how do they go about getting it? | Our prototype includes ‘Help’ pages and a ‘Report Issues’ page for design choices and features that were envisioned but not implemented in the current release.
+How does the service’s design visually relate to other government services? | We incorporated the MDHS logo and color theme to provide brand continuity.
 
 
 ## Play 4: Build the service using agile and iterative practices
 **Checklist** |**What we did**
 :------------- |:-------------
 Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed	 | We focused on the MVP and placed the remaining stories in the icebox (low-priority backlog)
-Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint with users.
-Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated via Skype Meetings and Lync. Our daily scrum meetings were facilitated via Skype and were kept to 15 minutes. 
-Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised of 2 developers (front-end and back-end), one Agile Coach / Scrum Master, one User Researcher/Usability Tester, one Tech Writer and the Product Manager
+Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint.
+Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated in a large meeting room and via PivotalTracker. Our daily scrum meetings were facilitated both in person and via dial-in and were kept to 30 minutes. Many team sessions were conducted to collaboratively develop pieces of working software. 
+Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised of the following individuals: Product Owner – Christopher Cox; Technical Architect / Back End Web Developer – Kirtish Kulkarni; Front End Web Developer – Ankit Kumar; Interaction Designer/User Researcher/Usability Tester – Mike Stubbs; DevOps Team - Gopal Krishna Dash, Kangkan Goswami; Tech Writer – Martha Koffman; Visual Designer - Arun Purohit; Agile Coach / Scrum Master – Altony Rice
 Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”	| Our Product Manager developed and prioritized user stories in the product backlog. 
 Use a source code version control system | We utilized GitHub for our source code repository. 
 Give the entire project team access to the issue tracker and version control system | All team members had access to Pivotal Tracker and GitHub.
@@ -67,26 +67,26 @@ Use code reviews to ensure quality | Frequent code reviews were conducted amongs
 How long does it take for a production deployment? | Our automated continuous integration pipeline (Jenkins) completes a build/deploy cycle within minutes.
 Which version control system is being used? | GitHub
 How are bugs tracked and tickets issued? What tool is used? | Pivotal Tracker
-How is the feature backlog managed? What tool is used? | The feature backlog is managed during the Product Backlog Refinement meeting. This is a workshop or series of workshops where the top priority backlog items are discussed and analyzed. Techniques such as User Stories and Lean Requirements are used to bring items to meet the Definition of Done. Pivotal Tracker.
-How often do you review and re-prioritize the feature and bug backlog? | We conduct Product Backlog Refinement meetings twice a week on Tuesdays and Thursdays for about 2 hours per meeting.
-How do you collect user feedback during development? How is that feedback used to improve the service?	| Notes taken during focus group sessions and via the feedback feature in the JustInMind prototyping tool. Demoing the product to end users affords you the opportunity to capture their feedback in either new features/user stories, making appropriate changes to existing user stories or removing existing features/user stories.
-At each stage of usability testing, which gaps were identified in addressing user needs?	| Users identified inefficiencies and confusing paths in the early workflow design. Subsequent iterations improved that flow, and user testing verified the changes were effective.
+How is the feature backlog managed? What tool is used? | Pivotal Tracker
+How often do you review and re-prioritize the feature and bug backlog? | At least once per sprint, typically 2-3 times per sprint
+How do you collect user feedback during development? How is that feedback used to improve the service?	| Notes taken during focus group sessions and via the feedback feature in the JustInMind prototyping tool.
+At each stage of usability testing, which gaps were identified in addressing user needs?	| Users identified bugs and unclear terminology (e.g. Quality Ratings) in the early workflow design. Subsequent iterations fixed the bugs, incorporated ‘Help’ definitions and user testing verified the changes were effective.
 
 
 ## Play 6: Assign one leader and hold that person accountable
 **Checklist** |**What we did**
 :------------- |:-------------
-A product owner has been identified | Christopher Cox was identified as the product owner
+A product owner has been identified | Chris Cox was identified as the product owner
 All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Christopher was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
 The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Christopher has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
 **Key Questions** |**Answers**
-Who is the product owner?	| Christopher Cox
-What does it take for the product owner to add or remove a feature from the service? | Christopher prioritized work through product backlog grooming and sprint planning. 
+Who is the product owner?	| Chris Cox
+What does it take for the product owner to add or remove a feature from the service? | Chris prioritized work through product backlog grooming and sprint planning. 
 
 ## Play 7: Bring in experienced teams
 **Checklist** |**What we did**
 :------------- |:-------------
-Member(s) of the team have experience building popular, high-traffic digital services | Most of our team members have been implementing high-traffic and mission-critical digital services across multiple projects.
+Member(s) of the team have experience building popular, high-traffic digital services | Most of our team members have been implementing high-traffic and mission-critical digital services.
 Member(s) of the team have experience designing mobile and web applications | Our Visual Designer and Front End Web Developers have experience designing and implementing modern, responsive mobile and web applications.
 Member(s) of the team have experience using automated testing frameworks | Our team members have implemented many projects using automated testing frameworks.
 Member(s) of the team have experience with modern development and operations (DevOps) techniques like continuous integration and continuous deployment | Our team members have implemented many projects using modern development and DevOps techniques including continuous integration and continuous deployment.
@@ -159,4 +159,4 @@ Ensure that data from the service is explicitly in the public domain, and that r
 Ensure that we maintain the rights to all data developed by third parties in a manner that is releasable and reusable at no cost to the public | The State owns all software developed by Unisys as part of this prototype.
 When appropriate, publish source code of projects or components online | The source code and artifacts are provided in GitHub.
 **Key Questions** |**Answers**
-How are you collecting user feedback for bugs and issues? | We provided a "Report Bugs or Issues" link in the prototype with the contact person's mobile # and email capability for any issues with the prototype or the documentation. To be implemented in future sprint(s)
+How are you collecting user feedback for bugs and issues? | We included a ‘Report Issues’ link/page in the tool.  Users can use the contact information listed in this page to report bugs, issues and future enhancement requests.
