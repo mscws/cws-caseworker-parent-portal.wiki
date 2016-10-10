@@ -1,6 +1,6 @@
 ### Deployment Procedures
 
-## Deploying the Parent Portal Application to QA Environment
+## Deploying the Child Care Provider Search Application to QA Environment
 
 The CI Job in Jenkins (Mississippi_Deploy4QA) performs the following tasks:
 * Picks up the latest binaries from Nexus Repository
