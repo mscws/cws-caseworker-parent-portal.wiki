@@ -1,4 +1,4 @@
-## Deploying the Parent Portal Application
+## Deploying the Child Care Provider Search Application
 * All code validated using automated unit testing
 * GitHub check in:
   * Automated unit tests checked in 
@@ -7,7 +7,6 @@
 ## Back end
 * User story requirements and acceptance testing complete
 * All code reviewed and verified with proper documentation
-* API descriptions documented in GitHub
 
 ## User Interface Components
 * Use story requirements and acceptance testing complete
