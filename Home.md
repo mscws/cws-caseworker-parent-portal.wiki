@@ -10,7 +10,7 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [Deployment Documentation](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Deployment-Documentation)
 
-## [Adherance to U.S. Digital Services Playbook](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Adherence-to-U.S.-Digital-Services-Playbook)
+## [Adherence to U.S. Digital Services Playbook](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Adherence-to-U.S.-Digital-Services-Playbook)
 
 ## [Human-Centered Design Process](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Human-Centered-Design-Process)
 
