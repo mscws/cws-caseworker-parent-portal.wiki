@@ -58,7 +58,7 @@ How does the service’s design visually relate to other government services? | 
 Ship a functioning “minimum viable product” (MVP) that solves a core user need as soon as possible, no longer than three months from the beginning of the project, using a “beta” or “test” period if needed	 | We focused on the MVP and placed the remaining stories in the icebox (low-priority backlog)
 Run usability tests frequently to see how well the service works and identify improvements that should be made	| We incorporated usability tests frequently at each sprint review and often mid-sprint.
 Ensure the individuals building the service communicate closely using techniques such as launch meetings, war rooms, daily standups, and team chat tools | Our team collaborated in a large meeting room and via PivotalTracker. Our daily scrum meetings were facilitated both in person and via dial-in and were kept to 30 minutes. Many team sessions were conducted to collaboratively develop pieces of working software. 
-Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised of the following individuals: Product Owner – Christopher Cox; Technical Architect / Back End Web Developer – Kirtish Kulkarni; Front End Web Developer – Ankit Kumar; Interaction Designer/User Researcher/Usability Tester – Mike Stubbs; DevOps Team - Gopal Krishna Dash, Kangkan Goswami; Tech Writer – Martha Koffman; Visual Designer - Arun Purohit; Agile Coach / Scrum Master – Altony Rice
+Keep delivery teams small and focused; limit organizational layers that separate these teams from the business owners | Our team comprised of the following individuals: Product Owner – Rob Plummer; Technical Architect / Back End Web Developer – Kirtish Kulkarni; Front End Web Developer – Ankit Kumar; Interaction Designer/User Researcher/Usability Tester – Mike Stubbs; DevOps Team - Gopal Krishna Dash, Kangkan Goswami; Tech Writer – Martha Koffman; Visual Designer - Arun Purohit; Agile Coach / Scrum Master – Altony Rice
 Create a prioritized list of features and bugs, also known as the “feature backlog” and “bug backlog”	| Our Product Manager developed and prioritized user stories in the product backlog. 
 Use a source code version control system | We utilized GitHub for our source code repository. 
 Give the entire project team access to the issue tracker and version control system | All team members had access to Pivotal Tracker and GitHub.
@@ -76,12 +76,12 @@ At each stage of usability testing, which gaps were identified in addressing use
 ## Play 6: Assign one leader and hold that person accountable
 **Checklist** |**What we did**
 :------------- |:-------------
-A product owner has been identified | Chris Cox was identified as the product owner
-All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Christopher was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
-The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Christopher has over 21 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
+A product owner has been identified | Rob Plummer was identified as the product owner
+All stakeholders agree that the product owner has the authority to assign tasks and make decisions about features and technical implementation details | Rob was assigned as leader and given authority, responsibility, and accountability for the quality of the prototype.
+The product owner has a product management background with technical experience to assess alternatives and weigh trade-offs | Rob has over 19 years working in the public sector with the government. He has spent the last 12 years focus on technical and product management implementing and managing product development engagements.
 **Key Questions** |**Answers**
-Who is the product owner?	| Chris Cox
-What does it take for the product owner to add or remove a feature from the service? | Chris prioritized work through product backlog grooming and sprint planning. 
+Who is the product owner?	| Rob Plummer
+What does it take for the product owner to add or remove a feature from the service? | Rob prioritized work through product backlog grooming and sprint planning. 
 
 ## Play 7: Bring in experienced teams
 **Checklist** |**What we did**
