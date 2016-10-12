@@ -38,11 +38,3 @@ Let us look at the configuration closely:
 
 The Build step picks up the binary (mscws-portal-api.war) from Nexus repository and the post-build action pushes it to the tomcat server on the QA environment using the manager console over HTTP. The URL and the credentials for Tomcat manager is shown in the image above.
 
-
-### Restoring a GIT Bundle
-2.	Restore a git bundle
-a.	Create an empty folder
-mkdir cws-repo
-copy <path to repo.bundle> .
-b.	Clone the bundle
-git clone repo.bundle
