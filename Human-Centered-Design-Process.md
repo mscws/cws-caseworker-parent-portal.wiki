@@ -67,6 +67,6 @@ As noted above, the initial set of audience selected to validate the design were
 ## Usability and UX testing.
 The research participants defined above were provided with prototypes and user stories. They were asked to accomplish the tasks while talking aloud. The behavior and execution of tasks were observed by the user research and communicated to the development team. 
 
- ## Prototype Refinement.
+## Prototype Refinement.
 
 On the basis of observations and feedback from the usability and UX testing, the language, the design was fine tuned. For example: The results page was initially named tabular view but after usability testing it was renamed to "List View" Additional requests like providing driving directions in Map view were added as user stories in product backlog    
