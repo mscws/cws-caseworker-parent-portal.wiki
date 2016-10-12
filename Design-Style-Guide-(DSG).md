@@ -13,6 +13,7 @@ The succeeding paragraphs illustrate the choices made by the design team for sty
 
 # Color Scheme
  
+[](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/DesignStyleGuide_files/image001.png)
 
 # Fonts
 
