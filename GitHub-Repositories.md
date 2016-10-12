@@ -1,4 +1,4 @@
-In order to easily run separate continuous integration pipelines for the front-end and back-end components, our development efforts utilized two separate GitHub repositories. In order to comply with RFI requirements, final application code and supporting documentation were consolidated into a single GitHub repository:
+In order to easily run separate continuous integration pipelines for the front-end and back-end components, our development efforts utilized two separate GitHub repositories. In order to comply with the RFP requirements, the final application code and supporting documentation were consolidated into a single GitHub repository:
 
 [Prototype Submitted Repository](https://github.com/mscws/cws-caseworker-parent-portal/)
 
