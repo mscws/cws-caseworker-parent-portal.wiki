@@ -4,6 +4,8 @@
 
 * NOTE: There maybe firewall constraints with client's internal environment connecting to AWS.
 
+* NOTE: In google map results view we are only showing the results with cities markers as data set provided for prototype does not have addresses of the providers.However in actual implementation we will show all the providers by address on google maps.
+
 * ASSUMPTION: The prototype was deployed in public cloud AWS and it was assumed that the client network has access to AWS.
 
 * ASSUMPTION: The 13 Plays from the U.S. Digital Services Playbook aren't organized in a prioritized or any given order.
