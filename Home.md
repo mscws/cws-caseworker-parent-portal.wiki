@@ -18,7 +18,7 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [Definition of "Done"](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Definition-of-%22Done%22)
 
-## [Parent Portal Prototype User Guide](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Parent-Portal-Prototype-User-Guide)
+## [Caseworker Parent Portal Prototype User Guide](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Parent-Portal-Prototype-User-Guide)
 
 ## [Mobile UI Screenshots](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Mobile-UI-Screenshots)
 
