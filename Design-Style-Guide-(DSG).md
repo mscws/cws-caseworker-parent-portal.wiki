@@ -8,6 +8,7 @@ Styling plays an important part in acceptance and usage and connecting the users
 1. Images
 1. Spacing
 1. Alignments 
+
 The succeeding paragraphs illustrate the choices made by the design team for styling the Provider search application 
 
 Color Scheme
