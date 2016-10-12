@@ -62,7 +62,7 @@ A lot. In fact almost 80% of design decisions were made building/rebuilding, rep
 
 ## Defining the Audience (User Research)
 
-As noted above, the initial set of audience selected to validate the design were eight Mississippi parents who have children ages one to ten years old. The parents responded to a request for volunteers to participate in a child care survey. They each received $50 gift cards to Target for their participation. Subsequent to their feedback and refinements on design approach, the low fidelity prototypes were created. The interaction with them was performed by a our user researcher.  Additionally, we used the feedback gathered from the case worker web conference to inform some design considerations. 
+As noted above, the initial set of audience selected to validate the design were eight Mississippi parents who have children ages one to ten years old. The parents responded to a request for volunteers to participate in a child care survey. Subsequent to their feedback and refinements on design approach, the low fidelity prototypes were created. The interaction with them was performed by a our user researcher.  Additionally, we used the feedback gathered from the case worker web conference to inform some design considerations. 
 
 ## Usability and UX testing.
 The research participants were provided with prototypes and user stories to review. They were asked to accomplish the tasks while talking aloud. The behavior and execution of tasks were observed by the user research and communicated to the development team. 
