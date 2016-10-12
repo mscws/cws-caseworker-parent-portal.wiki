@@ -1,7 +1,7 @@
 # Restoring a Git Bundle
-* Restore a git bundle
+1. Restore a git bundle
   * Create an empty folder
     * mkdir cws-repo
     * copy <path to repo.bundle> .
-* Clone the bundle
+1. Clone the bundle
   * git clone repo.bundle
