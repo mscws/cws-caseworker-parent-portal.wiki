@@ -1,1 +1,62 @@
-a
+Design Style Guide 
+
+Styling plays an important part in acceptance and usage and connecting the users to the software application. Unisys used the guidelines provided by standards.gov.usa to apply create a minimalistic yet distinct styling to the prototype. The important design decisions to take were :
+a.	Color palette
+b.	Typography
+c.	Buttons and interaction elements sizing
+d.	Images
+e.	Spacing
+f.	Alignments 
+The succeeding paragraphs illustrate the choices made by the design team for styling the Provider search application 
+
+Color Scheme
+ 
+
+Fonts
+
+Arial
+
+Department of Human Services
+Header 1 - 22px
+
+Department of Human Services
+Header 2 – 20px  
+
+Department of Human Services
+Header 3 – 18px
+
+Department of Human Services
+Header 4 – 16px
+
+Department of Human Services
+Header 5 – 14px
+
+Department of Human Services
+Header 6 – 12px
+
+
+
+Department of Human Services
+Normal paragraph
+
+Department of Human Services
+Small
+
+Department of Human Services
+Italic
+
+Department of Human Services
+Bold
+Buttons
+
+ 
+ 
+
+Form Elements
+
+ 
+ 
+Images
+
+ 
+
