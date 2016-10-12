@@ -125,7 +125,7 @@ How much capacity is available in your hosting environment? | AWS provides an ex
 How long does it take you to provision a new resource, like an application server? | A new resource can be provisioned within a few minutes.
 How have you designed your service to scale based on demand? | AWS monitoring triggers auto-scaling when predetermined thresholds are reached.
 How are you paying for your hosting infrastructure (e.g., by the minute, hourly, daily, monthly, fixed)? | Metered by the hour.
-Is your service hosted in multiple regions, availability zones, or data centers? | Multiple availability zones: US-WEST-2B & US-WEST-2C
+Is your service hosted in multiple regions, availability zones, or data centers? | Multiple availability zones: US-WEST-2A, US-WEST-2B & US-WEST-2C
 In the event of a catastrophic disaster to a data center, how long will it take to have the service operational? | A single data center outage will not affect the operation of the application.
 What data redundancy do you have built into the system, and what would be the impact of a catastrophic data loss? | Our MySQL database can be replicated across AWS Availability Zones via the Relational Database Services. Failure of a single Availability Zone does not affect system availability or create data loss.
 How often do you need to contact a person from your hosting provider to get resources or to fix an issue? | Resources are provisioned through a self-service portal and auto-scaling. Fix support support is available as needed, but has not been necessary in our experience.
