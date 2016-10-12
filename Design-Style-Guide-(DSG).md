@@ -11,7 +11,7 @@ Styling plays an important part in acceptance and usage and connecting the users
 
 The succeeding paragraphs illustrate the choices made by the design team for styling the Provider search application 
 
-Color Scheme
+# Color Scheme
  
 
 Fonts
