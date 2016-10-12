@@ -2,6 +2,8 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 # Sections
 
+## [ReadMe] (https://github.com/mscws/cws-caseworker-parent-portal/blob/master/README.md)
+
 ## [Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Application-Architecture)
 
 ## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Infrastructure-Architecture)
