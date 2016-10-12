@@ -4,6 +4,8 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [ReadMe] (https://github.com/mscws/cws-caseworker-parent-portal/blob/master/README.md)
 
+## [Design Style Guide (DSG)](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Design-Style-Guide-(DSG))
+
 ## [Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Application-Architecture)
 
 ## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Infrastructure-Architecture)
