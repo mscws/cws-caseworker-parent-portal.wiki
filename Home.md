@@ -20,7 +20,7 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [Definition of "Done"](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Definition-of-%22Done%22)
 
-## [Design Style Guide (DSG)](http://htmlpreview.github.io/?https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/DesignStyleGuide.htm))
+## [Design Style Guide (DSG)](http://htmlpreview.github.io/?https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/DesignStyleGuide.htm)
 
 ## [Caseworker Parent Portal Prototype User Guide](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Parent-Portal-Prototype-User-Guide)
 
