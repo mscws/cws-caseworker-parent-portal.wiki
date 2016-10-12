@@ -8,4 +8,4 @@
 
 * ASSUMPTION: The prototype was deployed in public cloud AWS and it was assumed that the client network has access to AWS.
 
-* ASSUMPTION: The 13 Plays from the U.S. Digital Services Playbook aren't organized in a prioritized or any given order.
+* ASSUMPTION: We did not prioritize the 13 Plays from the U.S. Digital Services Playbook in any given order. The plays selected were those that were aligned with the requirements outlined in the Mississippi Vendor Challenge.
