@@ -1,3 +1,4 @@
+http://htmlpreview.github.io/?
 # Design Style Guide 
 
 Styling plays an important part in acceptance and usage and connecting the users to the software application. Unisys used the guidelines provided by standards.gov.usa to apply create a minimalistic yet distinct styling to the prototype. The important design decisions to take were:
