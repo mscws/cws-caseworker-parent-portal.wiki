@@ -4,8 +4,6 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 
 ## [ReadMe] (https://github.com/mscws/cws-caseworker-parent-portal/blob/master/README.md)
 
-## [Design Style Guide (DSG)](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Design-Style-Guide-(DSG))
-
 ## [Application Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Application-Architecture)
 
 ## [Infrastructure Architecture](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Infrastructure-Architecture)
@@ -21,6 +19,8 @@ Welcome to the cws-caseworker-parent-portal-documentation wiki!
 ## [Notes and Assumptions](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Notes-and-Assumptions)
 
 ## [Definition of "Done"](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Definition-of-%22Done%22)
+
+## [Design Style Guide (DSG)](http://htmlpreview.github.io/?https://github.com/mscws/cws-caseworker-parent-portal/blob/master/designs/DesignStyleGuide.htm))
 
 ## [Caseworker Parent Portal Prototype User Guide](https://github.com/mscws/cws-caseworker-parent-portal/wiki/Parent-Portal-Prototype-User-Guide)
 
