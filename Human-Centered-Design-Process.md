@@ -65,8 +65,8 @@ A lot. In fact almost 80% of design decisions were made building/rebuilding, rep
 As noted above, the initial set of audience selected to validate the design were eight Mississippi parents who have children ages one to ten years old. The parents responded to a request for volunteers to participate in a child care survey. They each received $50 gift cards to Target for their participation. Subsequent to their feedback and refinements on design approach, the low fidelity prototypes were created. The interaction with them was performed by a our user researcher.  Additionally, we used the feedback gathered from the case worker web conference to inform some design considerations. 
 
 ## Usability and UX testing.
-The research participants defined above were provided with prototypes and user stories. They were asked to accomplish the tasks while talking aloud. The behavior and execution of tasks were observed by the user research and communicated to the development team. 
+The research participants were provided with prototypes and user stories to review. They were asked to accomplish the tasks while talking aloud. The behavior and execution of tasks were observed by the user research and communicated to the development team. 
 
 ## Prototype Refinement.
 
-On the basis of observations and feedback from the usability and UX testing, the language, the design was fine tuned. For example: The results page was initially named tabular view but after usability testing it was renamed to "List View" Additional requests like providing driving directions in Map view were added as user stories in product backlog    
+On the basis of observations and feedback from the usability and UX testing, the language and the design were fine tuned. For example: The results page was initially named tabular view but after usability testing it was renamed to "List View" Additionally, we added requests like providing driving directions in Map view as user stories in the product backlog. 
