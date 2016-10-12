@@ -14,7 +14,7 @@ The succeeding paragraphs illustrate the choices made by the design team for sty
 # Color Scheme
  
 
-Fonts
+# Fonts
 
 Arial
 
