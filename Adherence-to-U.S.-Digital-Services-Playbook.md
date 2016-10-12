@@ -13,8 +13,8 @@ Create a prioritized list of tasks the user is trying to accomplish, also known 
 As the digital service is being built, regularly test it with potential users to ensure it meets people’s needs |	Periodic user testing of wireframes, early functioning prototypes, and iteration increments was conducted. We used low and high fidelity prototypes iteratively, with testing between iterations. 
 **Key Questions** |**Answers**
 Who are your primary users?	| Parents who are eligible for subsidized child care services as identified by the Department of Early Childhood Care & Development. CPS Workers also conduct searches for children taken into the custody of the State. User accounts are not required to access and use the search portal.    
-What user needs will this service address? |	Provide tools for parents and/or CPS workers to easily identify child care resources.
-Why does the user want or need this service? |	The search page empowers eligible parents (or CPS workers acting on their behalf) to select quality child care that meets the needs of their family.
+What user needs will this service address? |	Provide tools for parents and CPS workers to easily identify child care resources.
+Why does the user want or need this service? |	The search page empowers eligible parents and CPS workers acting on their behalf to select quality child care that meets the needs of their family.
 Which people will have the most difficulty with the service? | People with little or no experience of using browser or mobile based applications.
 Which research methods were used? | Qualitative - 1:1 and group interviews, focus groups. Quantitative – Online survey, telephone interviews.
 What were the key findings? | Functionality was more important than flair. Users wanted the search page to provide details (e.g. available hours, capacity, quality rating) that would help them immediately narrow down their search results. Additionally, they wanted to attain information (contact info, appointment schedule) from the search that would allow easy communication with the provider.  
