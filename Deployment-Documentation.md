@@ -1,7 +1,7 @@
 # Deployment Procedures
 Deploy the prototype on an Infrastructure as a Service (IaaS) or Platform as Service (PaaS) provider with
-4.5.1.3.1. the ability to easily manage the configuration.
-4.5.1.3.2. the ability to monitor the deployment and be alerted on issues.
+* the ability to easily manage the configuration.
+* the ability to monitor the deployment and be alerted on issues.
 
 ## Deploying the Child Care Provider Search Application to QA Environment
 
