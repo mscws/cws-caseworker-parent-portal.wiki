@@ -1,3 +1,5 @@
+#Continuous Integration
+
 Continuous integration is a critical supporting tool for agile development. Rapid build and deploy is foundational to sprint velocity and staff efficiency. A high level overview of our continuous integration and deploy process is provided below:
 
 **Stage 1: Build, Unit Test and Code Coverage**
@@ -47,11 +49,15 @@ Continuous integration is a critical supporting tool for agile development. Rapi
 
 Jenkins maintains a manifest of build history. Detailed information on the results of builds and tests is maintained in the underlying tools.
 
-As evidence of our use of continuous integration for build, test and deploy we have included the screenshots below of our continuous integration automation which was an important part of completing the prototype in our 10 day development period.
+#Environment and Application Monitoring
+
+We have utilized Nagios for monitoring different parameters to monitor that the applications and other components of the continuous integration pipeline is up and running.
 
 **Monitoring Dashboard**
+
 ![Monitoring Dashboard](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/monitoring01.PNG)
 
 **Monitoring Graphs**
+
 ![Monitoring Graphs](https://github.com/mscws/cws-caseworker-parent-portal/blob/master/cws-parent-portal.wiki/wiki.imgs/monitoring02.PNG)
 
