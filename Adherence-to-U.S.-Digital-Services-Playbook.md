@@ -3,11 +3,11 @@ The Unisys Team Selected 10 plays from the U.S. Digital Services Playbook to gui
 
 We did not select the following plays because they were largely not applicable for the development of this prototype. The three plays not selected are the following:
 
-*Play 5 Structure budgets and contracts to support delivery - we did not employ this play because we did not rely on contractors when developing our prototype.
+* Play 5 Structure budgets and contracts to support delivery - we did not employ this play because we did not rely on contractors when developing our prototype.
 
-*Play 11 Manage security and privacy through reusable processes - we did not follow this play because all data for the current Child Care Search screen is already publically available and our prototype does not seek to collect data. It is worth noting that some user stories identified but not implemented due to time constraints would have demanded that we address this play.
+* Play 11 Manage security and privacy through reusable processes - we did not follow this play because all data for the current Child Care Search screen is already publically available and our prototype does not seek to collect data. It is worth noting that some user stories identified but not implemented due to time constraints would have demanded that we address this play.
 
-*Play 12 Use data to drive decisions - We did not follow this play because the scope of the prototype was so narrow and the envisioned user base was so small. We did provide information in the descriptions of our build and deployment processes on how we address monitoring of the application and leverage Amazon Web Services IaaS to help manage many of the concerns addressed in this play.
+* Play 12 Use data to drive decisions - We did not follow this play because the scope of the prototype was so narrow and the envisioned user base was so small. We did provide information in the descriptions of our build and deployment processes on how we address monitoring of the application and leverage Amazon Web Services IaaS to help manage many of the concerns addressed in this play.
 
 ## Play 1: Understand what people need
 **Checklist** |**What we did**
