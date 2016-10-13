@@ -1,4 +1,3 @@
-# Protoype Installation Steps
 ### Prerequisite Softwares
   There are few prerequisites for installing the Mississippi Vendor Challenge Prototype. 
   Following list of software’s are installed.
