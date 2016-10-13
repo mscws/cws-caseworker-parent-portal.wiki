@@ -1,5 +1,5 @@
 #U.S. Digital Services Playbook 
-Per the RFP, we followed all of the applicable playbook plays for the prototype. 
+The Unisys Team Selected 10 plays from the U.S. Digital Services Playbook to guide the development of our prototype. The details of how we satisfied the checklist items and key questions are provided in the tables below.
 
 ## Play 1: Understand what people need
 **Checklist** |**What we did**
