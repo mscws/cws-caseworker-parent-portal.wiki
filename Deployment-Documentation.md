@@ -1,7 +1,6 @@
 # Deployment Procedures
-Deploy the prototype on an Infrastructure as a Service (IaaS) or Platform as Service (PaaS) provider with
-* the ability to easily manage the configuration.
-* the ability to monitor the deployment and be alerted on issues.
+The prototype is deployed in AWS, which  provides a structured way of creating and maintaining infrastructure easily.
+AWS provides services that enable the creation, deployment and maintenance of infrastructure in a programmatic, descriptive, and declarative way. We used AWS Console to manage the configuration in an easy and faster manner. In addition, we have used Jenkins as our deployment orchestration tool in which the entire deployment is automated through integration of jobs into a single pipeline. The completion of each job can be monitored manually and a email can be triggered automatically at each logical step of deployment if any issues occur. 
 
 ## Deploying the Child Care Provider Search Application to QA Environment
 
