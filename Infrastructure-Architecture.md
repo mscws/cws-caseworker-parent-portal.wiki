@@ -11,7 +11,7 @@ As depicted in the diagram, we have deployed the following environments:
 * Code Repository [GitHub public]
 * Continuous Integration Environment (includes server and agents) [on-premises cloud infrastructure]
 * Nexus Repository Server [on-premises cloud infrastructure]
-* Application and environment monitoring server (Vanda appliance and Nagios) [on-premises cloud infrastructure]
+* Application and environment monitoring server (Nagios Monitoring Engine) [on-premises cloud infrastructure]
 * QA Environment [on-premises cloud infrastructure]
 * Production Environment [AWS EC2]
 
